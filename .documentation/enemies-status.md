@@ -152,6 +152,26 @@ Unlisted elemental and status responses are Normal.
 | 24 | Purifying Guardian | Thunder | — | Heavy Physical attacks, forced cleanse of all positive player effects (including Shield) | Resistant | Normal |
 | 25 | Storm Emperor (Boss) | Ice | Thunder immune | Thunder Retaliation, Wind Barrier (AGI), Hurricane (multi-hit Physical) | Resistant | Resistant |
 
+
+## Stages 26–30 — Ruined Space Temple
+
+| Stage | Enemy | Weakness | Resistance / Absorb | Attacks / Mechanics | Poison | Stun |
+|---|---|---|---|---|---|---|
+| 26 | Shattered Guardian | Thunder | Ice resist | Thorns, heavy Physical attack | Normal | Resistant |
+| 27 | Astral Mimic | Shifting | Shifting | Alternating elemental forms, Physical attacks | Normal | Normal |
+| 28 | Void Parasite | Fire | Ice resist | Poison, Slow, regeneration | Immune | Normal |
+| 29 | Living Constellation | Ice | Fire resist, Thunder absorb | Haste, multi-hit Thunder attack | Normal | Normal |
+| 30 | Eclipse Guardian (Boss) | — | Fire, Ice resist | Curse, Haste, heavy Thunder strike | Normal | Normal |
+
+### Notes
+
+- Astral Mimic cycles through three forms:
+    - Fire: Fire absorb, Ice weak, Thunder resist.
+    - Ice: Ice absorb, Thunder weak, Fire resist.
+    - Thunder: Thunder absorb, Fire weak, Ice resist.
+- Eclipse Guardian introduces Curse and rewards defensive builds. Consider relatively low HP during balancing.
+
+
 ## Recent Changes
 
 - Stage 9 — Cave Mantis: Permanent Fire absorption proposed, not yet confirmed.
