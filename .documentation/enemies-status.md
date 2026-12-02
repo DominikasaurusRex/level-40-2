@@ -119,7 +119,7 @@ Unlisted elemental and status responses are Normal.
 | 6 | Cave Bat | Thunder | — | AGI, Physical attacks | Normal | Normal |
 | 7 | Stone Tortoise | Ice | Thunder resist | Temporary Physical immunity | Normal | Immune |
 | 8 | Ankylosaur | — | Fire resist | Poison attacks, temporary Fire/Ice/Thunder resistance | Normal | Normal |
-| 9 | Cave Mantis | Ice | Fire absorb (proposed) | Multi-hit Physical, Fire attack | Resistant | Normal |
+| 9 | Cave Mantis | Ice | Fire absorb | Multi-hit Physical, Fire attack | Resistant | Normal |
 | 10 | Sauropod (Boss) | Thunder | — | Heavy flat DEF, Stun, Physical and Thunder attacks | Normal | Resistant |
 
 ## Stages 11–15 — Volcano
@@ -142,8 +142,28 @@ Unlisted elemental and status responses are Normal.
 | 19 | Thunder Beast | Ice | Thunder resist | Haste, Stun, heavy Thunder bursts | Resistant | Normal |
 | 20 | Magma Titan (Boss) | Ice | — | Heavy flat DEF, Physical and Fire attacks, periodic Fire burst | Normal | Normal |
 
+## Stages 21–25 — Storm Temple
+
+| Stage | Enemy | Weakness | Resistance / Absorb | Attacks / Mechanics | Poison | Stun |
+|---|---|---|---|---|---|---|
+| 21 | Ancient Construct | — | Fire, Ice, Thunder immune | Physical attacks, no flat DEF | Normal | Normal |
+| 22 | Counterattacking Sentinel | Ice | Fire resist | Physical attacks, Physical Retaliation | Normal | Normal |
+| 23 | Unstable Construct | Fire | — | Physical attacks, alternating heavy flat DEF and high AGI | Normal | Resistant |
+| 24 | Purifying Guardian | Thunder | — | Heavy Physical attacks, forced cleanse of all positive player effects (including Shield) | Resistant | Normal |
+| 25 | Storm Emperor (Boss) | Ice | Thunder immune | Thunder Retaliation, Wind Barrier (AGI), Hurricane (multi-hit Physical) | Resistant | Resistant |
+
 ## Recent Changes
 
 - Stage 9 — Cave Mantis: Permanent Fire absorption proposed, not yet confirmed.
 - Stage 16 — Snow Crawler: Slow added (confirmed).
 - Stages 14–15: Existing elemental absorption mechanics unchanged.
+
+
+
+
+### New Mechanics
+
+- **Retaliation:** Triggers a powerful counterattack after receiving a certain number of hits. Follows normal damage and defensive rules.
+- **Thorns:** Deals a small, flat amount of damage to the player per successful hit. Player DEF reduces this damage and can negate it entirely.
+- **Shifting Defenses:** Alternates between heavy flat DEF and high AGI.
+- **Forced Cleanse:** Removes all positive player effects, including accumulated Shield.
