@@ -30,7 +30,8 @@ Settled:
   - **Materials** each drop with a chance and an **amount** per monster, so stronger monsters are
     better material farms. The Library shows only which materials a monster *can* drop, never the
     chance or amount.
-- **Bosses** are every fifth stage (5, 10, 15, ...). A monster's data marks it as a boss, and the
+- **Bosses** are every fifth stage (5, 10, 15, ...) plus the superbosses at stages 41 and 42. A
+  monster's data marks it as a boss, and the
   Library reads that marker to show a boss icon next to its name.
 - **Damage responses** are written out for all four damage types (Physical, Fire, Ice, Thunder),
   even when most are Normal.
@@ -52,7 +53,7 @@ Sprites live in `public/enemies/<area>/`. Monster data lives in `src/monsters/<a
 (`forest-monsters.ts` for stages 1–5, `cave-monsters.ts` for stages 6–10), in the Level 40 2 shape
 with placeholder numbers. Stages 11–42 have no sprites or monster data yet.
 
-### Stages 1–5: Field + Forest
+### Stages 1–5: Forest
 
 | Stage | Monster | Sprite | Original Level 40 source |
 | ---: | --- | --- | --- |
@@ -97,30 +98,30 @@ No sprites yet.
 | 13 | Volcano | Frenzied Hunter |
 | 14 | Volcano | Crystal Parasite |
 | 15 | Volcano | Ash Phoenix (boss) |
-| 16 | Stormy Mountain Exterior | Snow Crawler |
-| 17 | Stormy Mountain Exterior | Lightning Wisp |
-| 18 | Stormy Mountain Exterior | Ice Raptor |
-| 19 | Stormy Mountain Exterior | Thunder Beast |
-| 20 | Stormy Mountain Exterior | Magma Titan (boss) |
-| 21 | Storm Temple | Ancient Construct |
-| 22 | Storm Temple | Counterattacking Sentinel |
-| 23 | Storm Temple | Unstable Construct |
-| 24 | Storm Temple | Purifying Guardian |
-| 25 | Storm Temple | Storm Emperor (boss) |
-| 26 | Ruined Space Temple | Shattered Guardian |
-| 27 | Ruined Space Temple | Astral Mimic |
-| 28 | Ruined Space Temple | Void Parasite |
-| 29 | Ruined Space Temple | Living Constellation |
-| 30 | Ruined Space Temple | Eclipse Guardian (boss) |
-| 31 | Moon Surface | Lunar Burrower |
-| 32 | Moon Surface | Crystal Scorpion |
-| 33 | Moon Surface | Meteor Beast |
-| 34 | Moon Surface | Lunar Phantom |
-| 35 | Moon Surface | Lunar Leviathan (boss) |
-| 36 | Moon Interior & Core | Lunar Parasite |
-| 37 | Moon Interior & Core | Living Crystal |
-| 38 | Moon Interior & Core | Abyssal Maw |
-| 39 | Moon Interior & Core | Core Guardian |
-| 40 | Moon Interior & Core | Heart of the Moon (boss) |
-| 41 | Superboss | Moon's Shadow |
-| 42 | Superboss | The Moon |
+| 16 | Storm Mountain | Snow Crawler |
+| 17 | Storm Mountain | Lightning Wisp |
+| 18 | Storm Mountain | Ice Raptor |
+| 19 | Storm Mountain | Thunder Beast |
+| 20 | Storm Mountain | Magma Titan (boss) |
+| 21 | Summit Temple | Ancient Construct |
+| 22 | Summit Temple | Counterattacking Sentinel |
+| 23 | Summit Temple | Unstable Construct |
+| 24 | Summit Temple | Purifying Guardian |
+| 25 | Summit Temple | Storm Emperor (boss) |
+| 26 | Floating Temple | Shattered Guardian |
+| 27 | Floating Temple | Astral Mimic |
+| 28 | Floating Temple | Void Parasite |
+| 29 | Floating Temple | Living Constellation |
+| 30 | Floating Temple | Eclipse Guardian (boss) |
+| 31 | Moon's Surface | Lunar Burrower |
+| 32 | Moon's Surface | Crystal Scorpion |
+| 33 | Moon's Surface | Meteor Beast |
+| 34 | Moon's Surface | Lunar Phantom |
+| 35 | Moon's Surface | Lunar Leviathan (boss) |
+| 36 | Moon's Interior | Lunar Parasite |
+| 37 | Moon's Interior | Living Crystal |
+| 38 | Moon's Interior | Abyssal Maw |
+| 39 | Moon's Interior | Core Guardian |
+| 40 | Moon's Interior | Heart of the Moon (boss) |
+| 41 | Superbosses | Moon's Shadow (boss) |
+| 42 | Superbosses | The Moon (boss) |

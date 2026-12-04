@@ -202,9 +202,11 @@ Mechanics used by the monster roster (`enemies-status.md`) beyond the statuses a
 
 - **Retaliation:** triggers a powerful counterattack after receiving a certain number of hits. It
   follows normal damage and defensive rules. A Retaliation can carry an element (for example
-  Thunder Retaliation).
+  Thunder Retaliation). It is shown among the monster's positive statuses, not on the timeline,
+  with the number of hits left until it fires.
 - **Thorns:** deals a small, flat amount of damage to the player per successful hit. Player DEF
-  reduces this damage and can negate it entirely.
+  reduces this damage and can negate it entirely. It is shown among the monster's positive
+  statuses.
 - **Shifting Defenses:** alternates between heavy flat DEF and high AGI.
 - **Forced cleanse:** removes all positive player effects, including accumulated Shield (see
   **Cleansing** above).

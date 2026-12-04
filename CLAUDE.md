@@ -118,7 +118,7 @@ Working design docs in `.documentation/`. They describe the sequel, not the orig
 
 Terminology: **zone**, **stage**, and **level** are interchangeable and all mean one of the 42
 fights (stage 1 = Slime). The player has no levels anymore, so "level" never refers to the player in
-Level 40 2. **Area** is the group of stages (Field + Forest, Cave, ...).
+Level 40 2. **Area** is the group of stages (Forest, Cave, ...).
 
 Rules for these docs:
 

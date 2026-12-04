@@ -8,12 +8,12 @@ The player is an adventurer called to a small town recently devastated by an eno
 
 | Stages | Area / boss |
 | --- | --- |
-| 1–5 | Field + Forest: a condensed return to the original opening, mostly physical attacks with a few elemental weaknesses and one or two elemental attackers. |
+| 1–5 | Forest: a condensed return to the original opening, mostly physical attacks with a few elemental weaknesses and one or two elemental attackers. |
 | 6–10 | Cave: select returning monsters from both the original Cave and Wasteland rosters. Take a different exit instead of following the original route into the Wasteland. |
-| 11–15 | Glacial Volcano interior: primarily fire, with some ice. |
-| 16–20 | Stormy Mountain exterior: primarily ice and thunder. |
+| 11–15 | Volcano: the interior of a glacial volcano, primarily fire, with some ice. |
+| 16–20 | Storm Mountain: the stormy mountain's exterior, primarily ice and thunder. |
 | 21–25 | Summit Temple: the storm guardian that devastated the town is the boss at stage 25. |
-| 26–30 | Broken temple floating in space. |
+| 26–30 | Floating Temple: a broken temple floating in space. |
 | 31–35 | Moon’s surface, travelling toward an entrance to its interior. |
 | 36–40 | Moon’s interior, culminating in the Heart of the Moon at stage 40. |
 | 41 | Superboss: Moon’s Shadow. |
@@ -42,7 +42,7 @@ The split within paired five-stage areas is flexible: aim for roughly 4–5 elem
 
 Balance elemental opportunities across the run rather than making every area evenly mixed. Across the final ten stages, each element should have at least two worthwhile offensive targets. A useful matchup can mean a weakness, or normal damage where another element is resisted. Consider encounter difficulty and duration as well as raw counts.
 
-Early weaknesses need not come with resistances. Introduce resistance, immunity and absorption more selectively as player options expand. Avoid long late-game stretches that make one element consistently ineffective, even though equipped weapons can be deactivated (deactivating one costs its attacks and empowerment charge). Exact resistances and superboss affinities will be decided with the individual rosters.
+Early weaknesses need not come with resistances. Introduce resistance, immunity and absorption more selectively as player options expand. Avoid long late-game stretches that make one element consistently ineffective, even though equipped weapons can be deactivated (deactivating one costs its attacks and empowerment charge). The resistances and superboss affinities are in `enemies-status.md`.
 
 ## Stage 25 — Apparent Victory
 

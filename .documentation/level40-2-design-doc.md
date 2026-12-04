@@ -26,7 +26,7 @@ Working design notes, 2026-11-01. This describes the **sequel**, not the origina
 - **Every run starts fresh**: full HP, and nothing of the previous run's combat state carries over.
 - Winning does not reset or fully heal the player. A weak enemy can provide an opportunity to accumulate Shield; damage from one encounter can cause defeat in the next.
 - Statuses persist for their remaining duration. For example, poison continues ticking into the next fight until it expires.
-- Additional or revised statuses may be needed; the final status roster remains open.
+- The status roster is final: Poison, Stun, Haste/Slow, Regeneration, Shield, DEF, AGI, Barrier, Absorb, Vulnerability, and Curse, plus the monster mechanics Retaliation, Thorns, and Shifting Defenses. Details are in `level40-2-balance-progression.md`.
 
 ## Combat and weapons
 
@@ -37,6 +37,7 @@ Working design notes, 2026-11-01. This describes the **sequel**, not the origina
   roles, and empowerment mechanics are defined in **weapons-and-empowerment.md**.
 - Weapon families can have multiple individual weapons with different damage values and elements.
 - The Smithy offers **a few weapons per family** to build. A built weapon is then **upgraded** at the Smithy; there are no separate stronger versions that replace it. Unique weapons count by their name.
+- Weapons have **grades 1–10**. At the same grade, all weapons deal roughly the same damage per second; they differ in family and element, not raw power. Weapons start at different grades (a basic weapon at grade 1, a later one, such as an elemental weapon, at grade 5), and each weapon upgrade raises a weapon by one grade. The Smithy's level caps the reachable grade (see `town.md`).
 - Weapons should have distinct roles and matchups. A matchup may temporarily block progression while the player farms toward another weapon, such as Dual Blades. Such progression gates are fair and intended.
 - The player selects **three weapon slots per run** in Town, allowing different elements and attack options to be combined.
 - **Equipment consists only of weapons**; there is no armor or accessory equipment system.
@@ -88,13 +89,14 @@ The full loadout, the attack timeline, when the player can act, and how monsters
 
 - Active skills are **bought through the skill board**.
 - The player selects **three active skills per run**. Together with three weapon slots, pre-run preparation fills **six loadout slots**. Three is enough because the weapons' empowered states already act as additional skills. Testing starts with three; if it proves too tight, a fourth slot (for example as a late progression unlock) can be considered.
-- Skills should offer a broader range of distinct effects to cover support roles without consumables. Examples include **Shield, Barrier, healing, damage element altering, elemental resistances and stunning**; the final skill roster remains open.
+- Skills should offer a broader range of distinct effects to cover support roles without consumables. Examples include **Shield, Barrier, healing, elemental resistances and stunning**; the final skill roster remains open.
 - A single active skill **may combine several effects or cover several damage types**, for example an elemental Barrier that halves all Fire, Ice, and Thunder damage. This keeps three skill slots flexible enough to cover support roles.
 - Active skills **may overlap with empowerments**, for example Poison, Curse, Stun, or a big
   elemental hit like a Staff spell. The player can never equip every weapon at once, and especially
   not every Staff, so a skill can bring an effect the current loadout's weapons do not have.
 - Weapon empowerments do not cover healing, Shield, DEF, AGI, Vulnerability, or Haste/Slow; those
-  come from active skills.
+  come from active skills. (Demon Dance only removes an active Slow when it starts; it never grants
+  Haste.)
 - Well-timed skills should be capable of **swinging a fight**.
 - Exact effects, costs, and cooldowns will be worked out during implementation.
 
@@ -177,7 +179,7 @@ The **Monument** is not a visitable place; it appears only in the Inn's repair m
 
 The core structural decisions are settled, including **three active-skill slots**.
 
-Detailed skill-board branches and prerequisites will have their own collection of Markdown files. Stage-skipping details, including the individual achievements and rewards, will have their own Markdown document. Individual weapons, skills, weapon bursts, statuses, monsters, and the superbosses belong in separate content documents. These are follow-up design work, not unresolved prerequisites for this overview.
+Detailed skill-board branches and prerequisites will have their own collection of Markdown files. Stage-skipping details, including the individual achievements and rewards, will have their own Markdown document. Individual weapons, skills, and empowerments belong in separate content documents; statuses are in `level40-2-balance-progression.md` and monsters, including the superbosses, in `enemies-status.md`. These are follow-up design work, not unresolved prerequisites for this overview.
 
 Existing working proposals above are retained as context until their dedicated documents define the details. Facility repair and upgrade structure is defined in `town.md`; exact costs and unlock timing remain implementation-balancing work.
 

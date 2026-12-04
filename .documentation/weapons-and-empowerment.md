@@ -143,6 +143,12 @@ Staff. Possible empowered spells include:
 - Applying Curse.
 - One extremely powerful Fire attack.
 - Equivalent Ice or Thunder techniques.
+- **Conversion:** for a duration, **every default attack** of the player (all three weapons,
+  including the Staff itself) deals its **entire damage** as the Staff's element: the Physical part
+  and any other element are converted too, so each hit is purely that one element. Active skills
+  are not converted. Used well, it turns an absorbing or resisting matchup into a weakness; used at
+  the wrong moment (for example into a Barrier or temporary absorb of that element), it weakens the
+  whole loadout at once.
 
 The Staff family defines the element-heavy normal attack structure. The individual Staff defines
 the empowered spell.
@@ -166,7 +172,8 @@ immune: a sufficiently valuable empowered technique still produces a reduced eff
 
 Smithy and Barracks progression have different jobs:
 
-- **Smithy upgrades** improve individual weapons and their base damage.
+- **Smithy upgrades** improve individual weapons and their base damage, one **grade** at a time
+  (grades 1–10, see `level40-2-design-doc.md` and `town.md`).
 - **Skill-board nodes** improve a weapon family's empowerment mechanic, and also provide damage
   through general nodes (such as **Power +1**) and weapon-specific passive nodes (such as **+2
   Physical damage to Hammers**).

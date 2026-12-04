@@ -8,7 +8,7 @@ combat concepts until the actual creatures are selected.
 Weakness = ×2, Resistance = ×0.5, Absorb = healing. Every damage type or status not listed for a
 monster is **Normal**. No additional mechanics are assumed beyond those listed.
 
-## Stages 1–5 — Fields & Forest
+## Stages 1–5 — Forest
 
 | Stage | Enemy | Weakness | Resistance / Absorb | Attacks / Mechanics | Poison | Stun |
 |---|---|---|---|---|---|---|
@@ -18,7 +18,7 @@ monster is **Normal**. No additional mechanics are assumed beyond those listed.
 | 4 | Sporecap | Fire | — | Poison attacks | Immune | Normal |
 | 5 | Thorn Dryad (Boss) | Fire | Ice, Thunder resist | AGI, Stun, Physical burst | Resistant | Normal |
 
-## Stages 6–10 — Caves & Wasteland
+## Stages 6–10 — Cave
 
 | Stage | Enemy | Weakness | Resistance / Absorb | Attacks / Mechanics | Poison | Stun |
 |---|---|---|---|---|---|---|
@@ -54,7 +54,7 @@ monster is **Normal**. No additional mechanics are assumed beyond those listed.
   restores HP. Immune to Stun, but Poison remains effective.
 - Poison is effective against all five enemies of this area.
 
-## Stages 16–20 — Stormy Mountain Exterior
+## Stages 16–20 — Storm Mountain
 
 | Stage | Enemy | Weakness | Resistance / Absorb | Attacks / Mechanics | Poison | Stun |
 |---|---|---|---|---|---|---|
@@ -78,7 +78,7 @@ monster is **Normal**. No additional mechanics are assumed beyond those listed.
   no Poison or Stun resistance or immunity. Fire resistance may be reconsidered when selecting the
   final creature.
 
-## Stages 21–25 — Storm Temple
+## Stages 21–25 — Summit Temple
 
 | Stage | Enemy | Weakness | Resistance / Absorb | Attacks / Mechanics | Poison | Stun |
 |---|---|---|---|---|---|---|
@@ -88,7 +88,7 @@ monster is **Normal**. No additional mechanics are assumed beyond those listed.
 | 24 | Purifying Guardian | Thunder | — | Heavy Physical attacks, forced cleanse of all positive player effects (including Shield) | Resistant | Normal |
 | 25 | Storm Emperor (Boss) | Ice | Thunder immune | Thunder Retaliation, Wind Barrier (AGI), Hurricane (multi-hit Physical) | Resistant | Resistant |
 
-## Stages 26–30 — Ruined Space Temple
+## Stages 26–30 — Floating Temple
 
 | Stage | Enemy | Weakness | Resistance / Absorb | Attacks / Mechanics | Poison | Stun |
 |---|---|---|---|---|---|---|
@@ -107,7 +107,7 @@ monster is **Normal**. No additional mechanics are assumed beyond those listed.
 - Eclipse Guardian introduces Curse and rewards defensive builds. Consider relatively low HP during
   balancing.
 
-## Stages 31–35 — Moon Surface
+## Stages 31–35 — Moon's Surface
 
 | Stage | Enemy | Weakness | Resistance / Absorb | Attacks / Mechanics | Poison | Stun |
 |---|---|---|---|---|---|---|
@@ -117,7 +117,7 @@ monster is **Normal**. No additional mechanics are assumed beyond those listed.
 | 34 | Lunar Phantom | — | Fire resist | Curse, AGI, Ice attack | Immune | Normal |
 | 35 | Lunar Leviathan (Boss) | Thunder | Ice resist | Forced cleanse, regeneration, heavy multi-hit Physical attack | Resistant | Resistant |
 
-## Stages 36–40 — Moon Interior & Core
+## Stages 36–40 — Moon's Interior
 
 | Stage | Enemy | Weakness | Resistance / Absorb | Attacks / Mechanics | Poison | Stun |
 |---|---|---|---|---|---|---|
@@ -131,8 +131,8 @@ monster is **Normal**. No additional mechanics are assumed beyond those listed.
 
 | Stage | Enemy | Weakness | Resistance / Absorb | Attacks / Mechanics | Poison | Stun |
 |---|---|---|---|---|---|---|
-| 41 | Moon's Shadow | — | Physical resist | Curse, AGI, Thunder Retaliation | Immune | Resistant |
-| 42 | The Moon | — | Fire, Ice, Thunder resist | Forced cleanse, regeneration, devastating multi-hit Physical attack | Resistant | Resistant |
+| 41 | Moon's Shadow (Boss) | — | Physical resist | Curse, AGI, Thunder Retaliation | Immune | Resistant |
+| 42 | The Moon (Boss) | — | Fire, Ice, Thunder resist | Forced cleanse, regeneration, devastating multi-hit Physical attack | Resistant | Resistant |
 
 ### Notes
 

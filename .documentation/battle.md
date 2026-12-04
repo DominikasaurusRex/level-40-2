@@ -92,8 +92,11 @@ Monster skills without a condition fire as soon as their cooldown is over.
 Some monsters also react directly to the player's hits (see "Monster mechanics" in
 `level40-2-balance-progression.md`):
 
-- **Retaliation** counterattacks after the monster has received a certain number of hits.
-- **Thorns** deals a small, flat amount of damage to the player per successful hit.
+- **Retaliation** counterattacks after the monster has received a certain number of hits. It is
+  **not on the timeline**; it is shown among the monster's positive statuses (buffs), with the
+  number of hits left until it fires (for example "Retaliation 3").
+- **Thorns** deals a small, flat amount of damage to the player per successful hit. It is also
+  shown among the monster's buffs.
 
 ## Skill presentation
 

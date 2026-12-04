@@ -27,7 +27,7 @@ unless explicitly stated here.
 | Inn | Repaired | Opens the Town repair modal; no upgrades. |
 | Gate | Repaired | Six wall upgrades that progressively protect unspent XP and Gold. |
 | Barracks | Broken | Repair, then roughly five upgrades tied to skill-board walls. |
-| Smithy | Broken | Repair, then roughly five upgrades unlocking higher-level weapons. |
+| Smithy | Broken | Repair, then roughly five upgrades raising the maximum weapon grade. |
 | Library | Broken | Repair unlocks useful monster records; one upgrade reveals combat abilities. |
 | Quest board | Broken | Repaired once; no further upgrades. |
 | Bar | Broken | Repair at 20% exchange efficiency, then three upgrades: 40%, 60%, and 80%. |
@@ -99,9 +99,28 @@ final skill board.
 
 Repairing the Smithy unlocks buying and improving weapons.
 
-The Smithy is upgraded roughly five times across the journey. Each upgrade opens a higher level of
-weapon selection or weapon improvement. The final number of Smithy upgrades should be coordinated
-with the weapon roster so every upgrade provides a meaningful new purchase tier.
+Weapons have **grades 1–10** (see `level40-2-design-doc.md`). Each weapon starts at its own grade,
+and each weapon upgrade raises it by one grade.
+
+The Smithy is upgraded roughly five times across the journey. Each Smithy level raises the
+**maximum grade** a weapon can reach. This does two things at once:
+
+- Existing weapons can be upgraded further.
+- New weapons become buildable once the maximum grade reaches their starting grade (a weapon
+  starting at grade 5 needs a Smithy that allows grade 5).
+
+A simple initial curve (tuning values):
+
+| Smithy state | Maximum weapon grade |
+| --- | ---: |
+| Repaired | 2 |
+| Upgrade 1 | 4 |
+| Upgrade 2 | 6 |
+| Upgrade 3 | 8 |
+| Upgrade 4 | 10 |
+
+The final number of Smithy upgrades should be coordinated with the weapon roster so every upgrade
+provides a meaningful new purchase tier.
 
 ## Library
 
@@ -112,14 +131,15 @@ initial useful record shows:
 - Maximum HP.
 - Responses to Physical, Fire, Ice, and Thunder damage: absorb, immune, resisted, normal, or
   vulnerable.
+- Poison and Stun responses, and whether the monster is weak to DEF or AGI.
 
 Name, zone, and HP alone do not provide enough information for the Library's core purpose of
 planning weapon loadouts, so damage-type responses are included in the repair rather than withheld
 as a separate upgrade.
 
-The Library can then be upgraded once to add detailed combat information for known monsters,
-including their attacks, skills, elements, and applied statuses. Exact rules for when a monster or
-ability becomes "known" remain content and implementation work.
+The Library can then be upgraded once. The upgrade adds the monster's **ATK, SPD, material drops,
+and skills**. Skills are shown only once they have been seen; skills seen before the upgrade count
+(see **library-modal.md**).
 
 The monster-manual interface and its discovery rules are defined in **library-modal.md**.
 

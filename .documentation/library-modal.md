@@ -3,6 +3,16 @@
 The Library monster manual uses the book look (`book-modal.md`): top bookmarks for areas, left
 bookmarks for the stages of the selected area.
 
+## Repair and upgrade
+
+- **Repaired Library:** name, zone, boss icon, image, HP, the responses to Physical, Fire, Ice,
+  and Thunder, and the status-resistance and defensive-traits row (Poison, Stun, weak to DEF, weak
+  to AGI).
+- **Upgraded Library:** additionally ATK, SPD, material drops, and the skill table. Skills appear
+  once they have been seen (see the discovery rules below).
+- Seen skills are recorded from the start, even before the Library is repaired or upgraded. A skill
+  seen before the upgrade shows as soon as the upgrade is bought.
+
 ## Discovery rules
 
 - Only zones the player has reached are listed.
@@ -28,7 +38,7 @@ every stage that has a monster. The discovery rules above are the target behavio
 
 Show the following from top to bottom:
 
-1. The monster name as the top label. A boss (every fifth stage) shows a boss icon next to its
+1. The monster name as the top label. A boss (every fifth stage, plus the superbosses at stages 41 and 42) shows a boss icon next to its
    name, read from the monster's boss marker.
 2. A large image of the monster.
 3. A two-column statistics grid.
@@ -38,7 +48,7 @@ Show the following from top to bottom:
 
 ### Statistics grid
 
-The left column contains:
+The left column contains (ATK, SPD, and Drops only with the upgraded Library):
 
 - **HP:** maximum HP, for example **HP: 100**.
 - **ATK:** the damage per hit of the monster's weapon (its basic attack), for example **ATK: 12**.
@@ -93,14 +103,14 @@ will be provided later.
 
 Directly below the statistics grid, show this exact single-row legend:
 
-**◎ = Weakness   △ = Resistance   ⨉ = Immunity   ◯ = Normal**
+**◎ = Weakness   △ = Resistance   ⨉ = Immunity   + = Absorb   ◯ = Normal**
 
-The combat system also supports absorption, but no Library symbol has been specified for it yet.
-Do not invent one; resolve it when the final icons are provided.
+`+` for Absorb is a placeholder. All these symbols will be replaced with SVG icons provided later.
+Absorb applies only to damage types; Poison and Stun never use it.
 
 ### Skills
 
-Below the legend, show a two-column grid:
+Below the legend, show a two-column grid (only with the upgraded Library):
 
 | Skill | Description |
 | --- | --- |
