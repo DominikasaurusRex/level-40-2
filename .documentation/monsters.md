@@ -176,7 +176,8 @@ work.
 ## Sprites and data
 
 Sprites live in `public/enemies/<area>/`, monster data in `src/monsters/<area>-monsters.ts`, in the
-Level 40 2 shape with placeholder numbers. Only stages 1–10 have sprites and data so far:
+Level 40 2 shape with placeholder numbers. All 42 stages have data; only stages 1–10 have sprites so
+far (the data of stages 11–42 already points to `public/enemies/<area-id>/<monster>.webp`):
 
 | Stage | Monster | Sprite | Original Level 40 source |
 | ---: | --- | --- | --- |

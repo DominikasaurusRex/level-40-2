@@ -3,55 +3,54 @@ import { EffectTarget, EffectType } from '@/combat/skill-effect'
 import type { MonsterDefinition } from '@/monsters/monster-definition'
 
 /**
- * TODO: Stages 6–10 (Cave), in stage order. All numbers are placeholders based on the original
- * Level 40 values. The designed responses and mechanics in `.documentation/monsters.md` are not
- * entered yet; weaknesses and material drops are not designed yet.
+ * TODO: Stages 6–10 (Cave), in stage order. HP, damage, timings, and rewards are rough guesses;
+ * DEF/AGI weaknesses and material drops are not designed yet (see `.documentation/monsters.md`).
  */
 export const caveMonsters: MonsterDefinition[] = [
   {
     name: 'Cave Bat',
     boss: false,
-    maxHp: 91,
+    maxHp: 60,
     damageResponses: {
       physical: DamageResponse.Normal,
       fire: DamageResponse.Normal,
       ice: DamageResponse.Normal,
-      thunder: DamageResponse.Normal,
+      thunder: DamageResponse.Vulnerable,
     },
     statusResponses: {
       poison: StatusResponse.Normal,
       stun: StatusResponse.Normal,
     },
-    weapon: { name: 'Bite', hit: { physical: 2 }, hits: 1, cooldown: 1200, initialCooldown: 1200 },
+    weapon: { name: 'Bite', hit: { physical: 3 }, hits: 1, cooldown: 1200, initialCooldown: 1200 },
     skills: [
       {
         id: 'cave-bat-evasive-flight',
         name: 'Evasive Flight',
         description: 'Gains evasion',
         cooldown: 8000,
-        initialCooldown: 8000,
+        initialCooldown: 3000,
         effects: [{ type: EffectType.Agi, target: EffectTarget.Self, charges: 2 }],
       },
     ],
     defensiveWeaknesses: [],
-    rewards: { xp: 162, gold: { min: 20, max: 30 }, drops: [] },
+    rewards: { xp: 32, gold: { min: 8, max: 14 }, drops: [] },
     sprite: { image: '/enemies/cave/cave-bat.webp', scale: 0.55, groundOffset: 135 },
   },
   {
     name: 'Stone Tortoise',
     boss: false,
-    maxHp: 105,
+    maxHp: 85,
     damageResponses: {
       physical: DamageResponse.Normal,
       fire: DamageResponse.Normal,
-      ice: DamageResponse.Normal,
-      thunder: DamageResponse.Normal,
+      ice: DamageResponse.Vulnerable,
+      thunder: DamageResponse.Resisted,
     },
     statusResponses: {
       poison: StatusResponse.Normal,
-      stun: StatusResponse.Normal,
+      stun: StatusResponse.Immune,
     },
-    weapon: { name: 'Bite', hit: { physical: 4 }, hits: 1, cooldown: 3000, initialCooldown: 3000 },
+    weapon: { name: 'Bite', hit: { physical: 6 }, hits: 1, cooldown: 3000, initialCooldown: 3000 },
     skills: [
       {
         id: 'stone-tortoise-stone-shell',
@@ -71,16 +70,16 @@ export const caveMonsters: MonsterDefinition[] = [
       },
     ],
     defensiveWeaknesses: [],
-    rewards: { xp: 171, gold: { min: 20, max: 32 }, drops: [] },
+    rewards: { xp: 40, gold: { min: 10, max: 16 }, drops: [] },
     sprite: { image: '/enemies/cave/stone-tortoise.webp', scale: 0.75, groundOffset: 15 },
   },
   {
     name: 'Ankylosaur',
     boss: false,
-    maxHp: 232,
+    maxHp: 110,
     damageResponses: {
       physical: DamageResponse.Normal,
-      fire: DamageResponse.Normal,
+      fire: DamageResponse.Resisted,
       ice: DamageResponse.Normal,
       thunder: DamageResponse.Normal,
     },
@@ -88,7 +87,7 @@ export const caveMonsters: MonsterDefinition[] = [
       poison: StatusResponse.Normal,
       stun: StatusResponse.Normal,
     },
-    weapon: { name: 'Tail Club', hit: { physical: 8 }, hits: 1, cooldown: 3000, initialCooldown: 3000 },
+    weapon: { name: 'Tail Club', hit: { physical: 8 }, hits: 1, cooldown: 3200, initialCooldown: 3200 },
     skills: [
       {
         id: 'ankylosaur-harden',
@@ -111,13 +110,13 @@ export const caveMonsters: MonsterDefinition[] = [
         name: 'Spiked Tail',
         description: 'Physical attack that poisons you',
         cooldown: 9000,
-        initialCooldown: 9000,
+        initialCooldown: 7000,
         effects: [
-          { type: EffectType.Damage, target: EffectTarget.Opponent, hit: { physical: 16 }, hits: 1 },
+          { type: EffectType.Damage, target: EffectTarget.Opponent, hit: { physical: 14 }, hits: 1 },
           {
             type: EffectType.Poison,
             target: EffectTarget.Opponent,
-            amountPerTick: 4,
+            amountPerTick: 3,
             tickInterval: 1000,
             duration: 4000,
           },
@@ -125,68 +124,106 @@ export const caveMonsters: MonsterDefinition[] = [
       },
     ],
     defensiveWeaknesses: [],
-    rewards: { xp: 540, gold: { min: 30, max: 45 }, drops: [] },
+    rewards: { xp: 50, gold: { min: 12, max: 20 }, drops: [] },
     sprite: { image: '/enemies/cave/ankylosaur.webp', scale: 0.9, groundOffset: -8 },
   },
   {
     name: 'Cave Mantis',
     boss: false,
-    maxHp: 133,
+    maxHp: 100,
     damageResponses: {
       physical: DamageResponse.Normal,
-      fire: DamageResponse.Normal,
-      ice: DamageResponse.Normal,
+      fire: DamageResponse.Absorb,
+      ice: DamageResponse.Vulnerable,
       thunder: DamageResponse.Normal,
     },
     statusResponses: {
-      poison: StatusResponse.Normal,
+      poison: StatusResponse.Resistant,
       stun: StatusResponse.Normal,
     },
-    weapon: { name: 'Scythe Arms', hit: { physical: 2 }, hits: 2, cooldown: 1800, initialCooldown: 1800 },
+    weapon: { name: 'Scythe Arms', hit: { physical: 3 }, hits: 2, cooldown: 1800, initialCooldown: 1800 },
     skills: [
       {
         id: 'cave-mantis-flurry',
         name: 'Flurry',
         description: 'Many quick Physical hits',
         cooldown: 6500,
-        initialCooldown: 6500,
+        initialCooldown: 5000,
         effects: [{ type: EffectType.Damage, target: EffectTarget.Opponent, hit: { physical: 4 }, hits: 3 }],
+      },
+      {
+        id: 'cave-mantis-ember-slash',
+        name: 'Ember Slash',
+        description: 'Physical and Fire attack',
+        cooldown: 9000,
+        initialCooldown: 7000,
+        effects: [
+          {
+            type: EffectType.Damage,
+            target: EffectTarget.Opponent,
+            hit: { physical: 3, element: { type: DamageType.Fire, amount: 8 } },
+            hits: 1,
+          },
+        ],
       },
     ],
     defensiveWeaknesses: [],
-    rewards: { xp: 189, gold: { min: 22, max: 34 }, drops: [] },
+    rewards: { xp: 60, gold: { min: 14, max: 22 }, drops: [] },
     sprite: { image: '/enemies/cave/cave-mantis.webp', scale: 0.75, groundOffset: 15 },
   },
   {
     name: 'Sauropod',
     boss: true,
-    maxHp: 352,
+    maxHp: 220,
     damageResponses: {
       physical: DamageResponse.Normal,
       fire: DamageResponse.Normal,
       ice: DamageResponse.Normal,
-      thunder: DamageResponse.Normal,
+      thunder: DamageResponse.Vulnerable,
     },
     statusResponses: {
       poison: StatusResponse.Normal,
-      stun: StatusResponse.Normal,
+      stun: StatusResponse.Resistant,
     },
-    weapon: { name: 'Stamp', hit: { physical: 14 }, hits: 1, cooldown: 4000, initialCooldown: 4000 },
+    weapon: { name: 'Stamp', hit: { physical: 12 }, hits: 1, cooldown: 4000, initialCooldown: 4000 },
     skills: [
+      {
+        id: 'sauropod-thick-hide',
+        name: 'Thick Hide',
+        description: 'Greatly reduces damage from each hit',
+        cooldown: 12000,
+        initialCooldown: 1000,
+        effects: [{ type: EffectType.Def, target: EffectTarget.Self, amount: 4, duration: 6000 }],
+      },
       {
         id: 'sauropod-stomp',
         name: 'Stomp',
         description: 'Stuns you and hits hard',
         cooldown: 10000,
-        initialCooldown: 10000,
+        initialCooldown: 8000,
         effects: [
-          { type: EffectType.Stun, target: EffectTarget.Opponent, duration: 1800 },
-          { type: EffectType.Damage, target: EffectTarget.Opponent, hit: { physical: 34 }, hits: 1 },
+          { type: EffectType.Stun, target: EffectTarget.Opponent, duration: 1500 },
+          { type: EffectType.Damage, target: EffectTarget.Opponent, hit: { physical: 26 }, hits: 1 },
+        ],
+      },
+      {
+        id: 'sauropod-thunder-roar',
+        name: 'Thunder Roar',
+        description: 'High damage Thunder attack',
+        cooldown: 11000,
+        initialCooldown: 6000,
+        effects: [
+          {
+            type: EffectType.Damage,
+            target: EffectTarget.Opponent,
+            hit: { physical: 0, element: { type: DamageType.Thunder, amount: 18 } },
+            hits: 1,
+          },
         ],
       },
     ],
     defensiveWeaknesses: [],
-    rewards: { xp: 567, gold: { min: 40, max: 60 }, drops: [] },
+    rewards: { xp: 120, gold: { min: 30, max: 45 }, drops: [] },
     sprite: { image: '/enemies/cave/sauropod.webp', scale: 1, groundOffset: 1 },
   },
 ]

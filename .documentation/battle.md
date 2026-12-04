@@ -78,11 +78,13 @@ look at the current state of the fight, so a player's action can trigger them ri
   player just cast. This can be baited on purpose.
 - A **heal** or **Regeneration** waits until the monster has lost enough HP.
 
-Some monsters also react directly to the player's hits:
+Some monster skills put statuses on the monster that react directly to the player's hits (see
+`combat.md`):
 
 - **Retaliation** counterattacks after the monster has received a certain number of hits. It is shown
   among the monster's positive statuses (buffs) with the number of hits left until it fires (for
-  example "Retaliation 3").
+  example "Retaliation 3"). The skill that applies it can be on the timeline; the counterattack
+  itself is not.
 - **Thorns** deals a small, flat amount of damage to the player per successful hit. It is also shown
   among the monster's buffs.
 

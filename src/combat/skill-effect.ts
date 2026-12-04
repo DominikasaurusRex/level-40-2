@@ -13,6 +13,8 @@ export enum EffectType {
   Agi = 'agi',
   DamageResponse = 'damage-response',
   AttackSpeed = 'attack-speed',
+  Thorns = 'thorns',
+  Retaliation = 'retaliation',
 }
 
 /** Who an effect (or a cleanse) lands on. Written out on every effect, even the obvious ones. */
@@ -102,6 +104,24 @@ export interface AttackSpeedEffect extends EffectBase {
   duration: number
 }
 
+/** Flat damage to the attacker per successful hit taken; the attacker's DEF reduces it. */
+export interface ThornsEffect extends EffectBase {
+  type: EffectType.Thorns
+  amount: number
+  duration: number
+}
+
+/**
+ * No duration: lasts until it fires once `afterHits` hits were taken, then ends. Applying it again
+ * while one is active does nothing.
+ */
+export interface RetaliationEffect extends EffectBase {
+  type: EffectType.Retaliation
+  afterHits: number
+  hit: HitDamage
+  hits: number
+}
+
 export type SkillEffect =
   | DamageEffect
   | PoisonEffect
@@ -114,6 +134,8 @@ export type SkillEffect =
   | AgiEffect
   | DamageResponseEffect
   | AttackSpeedEffect
+  | ThornsEffect
+  | RetaliationEffect
 
 /**
  * Cleansing is not an effect: a skill may additionally cleanse. On `Self` it removes the caster's

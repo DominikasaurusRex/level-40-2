@@ -23,10 +23,11 @@ and how; ask when the intended new design is unclear.
 - Most of the code is still the original Level 40 code: 8 areas (Field → Abyss), level-ups,
   Shield-style DEF, Bleed, and so on. Code with no future is parked in `src/legacy/` (see
   **Code layout**).
-- Monster data holds only the ten monsters for stages 1–10 (`src/monsters/forest-monsters.ts`,
-  `cave-monsters.ts`) in the Level 40 2 shape (`monsters/monster-definition.ts`,
-  `combat/damage.ts`, `combat/skill-effect.ts`) with placeholder numbers. The original engine cannot
-  run them.
+- Monster data holds all 42 stages, one file per area (`src/monsters/<area>-monsters.ts`, joined in
+  `stages.ts`), in the Level 40 2 shape (`monsters/monster-definition.ts`,
+  `combat/damage.ts`, `combat/skill-effect.ts`). Responses and mechanics follow the roster in
+  `monsters.md`; HP, damage, timings, and rewards are rough guesses. The original engine cannot run
+  them.
 - **Implemented for Level 40 2 so far:**
   - Console shell adjusted (wider screen, no SELECT, mobile mode; see `cleaning.md`).
   - Town: places as `PlaceId` (`src/town/town.ts`) with conditional backgrounds, `TownScreen.vue`,

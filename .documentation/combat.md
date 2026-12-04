@@ -62,7 +62,7 @@ For Stun, resistance reduces the duration. The exact reduction and increase are 
 
 ## Statuses
 
-The status roster is **final**. Monsters additionally use the mechanics under **Monster mechanics**.
+The status roster is **final**. Monsters additionally use the patterns under **Monster mechanics**.
 
 - **Poison:** damage over time. Bypasses AGI, DEF, and Shield. Reapplying Poison merges it with the
   active one: the higher **damage per tick** is kept and the durations **add up**. Example: a
@@ -111,10 +111,22 @@ The status roster is **final**. Monsters additionally use the mechanics under **
   even after the enemy that applied it dies. Because damage types stay separate, a player can
   deliberately deal Fire damage while cursed and activate a Fire Barrier or Fire Absorb before
   expiry. Replaces the old healing-reduction Curse.
+- **Thorns:** for a duration, deals a small, flat amount of damage to the attacker per successful
+  hit taken. The attacker's DEF reduces this damage and can negate it entirely.
+- **Retaliation:** a counterattack that fires once the bearer has taken a certain number of hits. It
+  **has no duration** (like Shield, it does not expire): it stays until it fires, then ends. The
+  counterattack follows normal damage and defensive rules and can carry an element (for example
+  Thunder Retaliation). Its status shows the number of hits left until it fires. **Applying it again
+  while it is still active has no effect**: the active Retaliation and its hit count stay as they
+  are.
+
+Thorns and Retaliation are positive statuses, applied by a skill like any other status, and a forced
+cleanse removes them. In principle the player could have them, but no player skill grants them.
 
 **Reapplying** a status **refreshes its duration**, without stacking separate copies, and a
 **stronger** application replaces a weaker one. Exceptions: **Shield and AGI stack**, **Poison
-merges**, and temporary damage responses follow the "last cast counts" rule above.
+merges**, **Retaliation ignores a new application while active**, and temporary damage responses
+follow the "last cast counts" rule above.
 
 ## Skill effects
 
@@ -134,6 +146,8 @@ itself or the opponent), even when the usual choice is obvious. Each effect need
 | AGI | Charges |
 | Damage response (Barrier, Absorb, Vulnerability) | Damage types, response (absorb, immune, resisted, or vulnerable), duration |
 | Curse | Duration |
+| Thorns | Damage per hit taken, duration |
+| Retaliation | Hits until it fires, the counterattack (Physical amount, optional element and its amount, hit count) |
 
 **Barrier, Absorb, and Vulnerability are one effect:** a temporary damage response for one or more
 damage types. Barrier is the resisted or immune version, Absorb the absorbing one, Vulnerability the
@@ -147,7 +161,8 @@ monsters, and like an effect it states its target:
 
 - **Cleanse** (on self): removes negative statuses from the caster (such as Poison, Stun, Curse).
 - **Forced cleanse** (on the opponent): removes **every positive effect** from the target,
-  **including Shield** (also Regeneration, DEF, AGI, Barrier, Absorb). The name is not decided yet.
+  **including Shield** (also Regeneration, DEF, AGI, Barrier, Absorb, Haste, Thorns, Retaliation).
+  The name is not decided yet.
 
 **Empowered weapon states can never be cleansed**, neither by a forced cleanse nor by a cleanse on
 self. This gives the defensive empowered states (such as Guard stance) a reliably useful role.
@@ -179,15 +194,10 @@ over.
 
 ## Monster mechanics
 
-Mechanics used by the monster roster (`monsters.md`) beyond the statuses and effects above:
+Patterns used by the monster roster (`monsters.md`), built from the statuses and effects above:
 
-- **Retaliation:** triggers a powerful counterattack after receiving a certain number of hits. It
-  follows normal damage and defensive rules and can carry an element (for example Thunder
-  Retaliation). It is shown among the monster's positive statuses, not on the timeline, with the
-  number of hits left until it fires.
-- **Thorns:** deals a small, flat amount of damage to the player per successful hit. Player DEF
-  reduces this damage and can negate it entirely. It is shown among the monster's positive statuses.
-- **Shifting Defenses:** alternates between heavy flat DEF and high AGI.
+- **Shifting Defenses:** alternates between heavy flat DEF and high AGI (two skills timed to take
+  turns).
 - **Forced cleanse:** see **Cleansing**.
 
 ## Damage resolution
