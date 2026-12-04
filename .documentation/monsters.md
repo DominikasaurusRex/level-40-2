@@ -60,7 +60,8 @@ actual creatures are selected.
 | 9 | Cave Mantis | Ice | Fire absorb | Multi-hit Physical, Fire attack | Resistant | Normal |
 | 10 | Sauropod (Boss) | Thunder | — | Heavy flat DEF, Stun, Physical and Thunder attacks | Normal | Resistant |
 
-- **Stage 9:** Permanent Fire absorption is proposed, not yet confirmed.
+- **Stage 9:** The Cave Mantis's permanent Fire absorption is the early introduction of absorbing,
+  where deactivating a weapon first pays off.
 
 ### Stages 11–15 — Volcano
 
@@ -192,7 +193,19 @@ far (the data of stages 11–42 already points to `public/enemies/<area-id>/<mon
 | 9 | Cave Mantis | `cave/cave-mantis.webp` | Cave, level 14 |
 | 10 | Sauropod | `cave/sauropod.webp` | Wasteland, level 19 |
 
+## DEF/AGI weaknesses (first pass)
+
+Derived from the attack patterns in the data: **weak to DEF** for many small hits, **weak to AGI**
+for big, slow hits, neither when the main threat bypasses both (Poison).
+
+| Weak to | Stages |
+| --- | --- |
+| DEF | 1 Slime, 6 Cave Bat, 9 Cave Mantis, 13 Frenzied Hunter, 18 Ice Raptor, 29 Living Constellation, 35 Lunar Leviathan, 40 Heart of the Moon, 42 The Moon |
+| AGI | 2, 3, 5, 7, 8, 10, 11, 12, 14, 15, 16, 17, 19, 20, 21, 22, 23, 24, 26, 27, 30, 31, 32, 33, 34, 36, 37, 38, 39, 41 |
+| Both | 25 Storm Emperor (heavy claw and the multi-hit Hurricane) |
+| Neither | 4 Sporecap, 28 Void Parasite (Poison-focused) |
+
 ## Open
 
-- Stats, DEF/AGI weaknesses, material drops, and the remaining skills.
-- Rework for earlier absorb introduction for the deactivate weapons.
+- Stats, material drops, and the final skills.
+- Review of the DEF/AGI first pass.

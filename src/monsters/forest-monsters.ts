@@ -1,10 +1,11 @@
 import { DamageResponse, DamageType, StatusResponse } from '@/combat/damage'
 import { EffectTarget, EffectType } from '@/combat/skill-effect'
-import type { MonsterDefinition } from '@/monsters/monster-definition'
+import { DefensiveWeakness, type MonsterDefinition } from '@/monsters/monster-definition'
 
 /**
  * TODO: Stages 1–5 (Forest), in stage order. HP, damage, timings, and rewards are rough guesses;
- * DEF/AGI weaknesses and material drops are not designed yet (see `.documentation/monsters.md`).
+ * DEF/AGI weaknesses are a first pass; material drops are not designed yet (see
+ * `.documentation/monsters.md`).
  */
 export const forestMonsters: MonsterDefinition[] = [
   {
@@ -39,7 +40,7 @@ export const forestMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Def],
     rewards: { xp: 10, gold: { min: 3, max: 6 }, drops: [] },
     sprite: { image: '/enemies/forest/slime.webp', scale: 0.4 },
   },
@@ -68,7 +69,7 @@ export const forestMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.Damage, target: EffectTarget.Opponent, hit: { physical: 7 }, hits: 1 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 14, gold: { min: 4, max: 8 }, drops: [] },
     sprite: { image: '/enemies/forest/wild-boar.webp', scale: 0.65 },
   },
@@ -112,7 +113,7 @@ export const forestMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 18, gold: { min: 5, max: 10 }, drops: [] },
     sprite: { image: '/enemies/forest/moss-boar.webp', scale: 0.8, groundOffset: 15 },
   },
@@ -182,7 +183,7 @@ export const forestMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 50, gold: { min: 15, max: 25 }, drops: [] },
     sprite: { image: '/enemies/forest/thorn-dryad.webp', scale: 1.2, groundOffset: 45 },
   },

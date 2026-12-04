@@ -1,10 +1,10 @@
 import { DamageResponse, DamageType, StatusResponse } from '@/combat/damage'
 import { EffectTarget, EffectType } from '@/combat/skill-effect'
-import type { MonsterDefinition } from '@/monsters/monster-definition'
+import { DefensiveWeakness, type MonsterDefinition } from '@/monsters/monster-definition'
 
 /**
  * TODO: Stages 26–30 (Floating Temple), in stage order. HP, damage, timings, rewards, and skill
- * names are rough guesses; DEF/AGI weaknesses, material drops, and sprites are not done yet (see
+ * names are rough guesses and DEF/AGI weaknesses a first pass; material drops and sprites are not done yet (see
  * `.documentation/monsters.md`).
  */
 export const floatingTempleMonsters: MonsterDefinition[] = [
@@ -33,7 +33,7 @@ export const floatingTempleMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.Thorns, target: EffectTarget.Self, amount: 4, duration: 6000 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 200, gold: { min: 40, max: 60 }, drops: [] },
     sprite: { image: '/enemies/floating-temple/shattered-guardian.webp' },
   },
@@ -90,7 +90,7 @@ export const floatingTempleMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 210, gold: { min: 42, max: 62 }, drops: [] },
     sprite: { image: '/enemies/floating-temple/astral-mimic.webp' },
   },
@@ -174,7 +174,7 @@ export const floatingTempleMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.AttackSpeed, target: EffectTarget.Self, multiplier: 1.5, duration: 5000 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Def],
     rewards: { xp: 230, gold: { min: 46, max: 66 }, drops: [] },
     sprite: { image: '/enemies/floating-temple/living-constellation.webp' },
   },
@@ -226,7 +226,7 @@ export const floatingTempleMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 500, gold: { min: 110, max: 160 }, drops: [] },
     sprite: { image: '/enemies/floating-temple/eclipse-guardian.webp' },
   },

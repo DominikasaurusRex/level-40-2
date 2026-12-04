@@ -1,10 +1,10 @@
 import { DamageResponse, DamageType, StatusResponse } from '@/combat/damage'
 import { EffectTarget, EffectType } from '@/combat/skill-effect'
-import type { MonsterDefinition } from '@/monsters/monster-definition'
+import { DefensiveWeakness, type MonsterDefinition } from '@/monsters/monster-definition'
 
 /**
  * TODO: Stages 36–40 (Moon's Interior), in stage order. HP, damage, timings, rewards, and skill
- * names are rough guesses; DEF/AGI weaknesses, material drops, and sprites are not done yet (see
+ * names are rough guesses and DEF/AGI weaknesses a first pass; material drops and sprites are not done yet (see
  * `.documentation/monsters.md`).
  */
 export const moonInteriorMonsters: MonsterDefinition[] = [
@@ -53,7 +53,7 @@ export const moonInteriorMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 330, gold: { min: 62, max: 88 }, drops: [] },
     sprite: { image: '/enemies/moon-interior/lunar-parasite.webp' },
   },
@@ -105,7 +105,7 @@ export const moonInteriorMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.Thorns, target: EffectTarget.Self, amount: 7, duration: 6000 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 340, gold: { min: 64, max: 90 }, drops: [] },
     sprite: { image: '/enemies/moon-interior/living-crystal.webp' },
   },
@@ -142,7 +142,7 @@ export const moonInteriorMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.AttackSpeed, target: EffectTarget.Opponent, multiplier: 0.6, duration: 5000 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 350, gold: { min: 66, max: 92 }, drops: [] },
     sprite: { image: '/enemies/moon-interior/abyssal-maw.webp' },
   },
@@ -195,7 +195,7 @@ export const moonInteriorMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 360, gold: { min: 68, max: 95 }, drops: [] },
     sprite: { image: '/enemies/moon-interior/core-guardian.webp' },
   },
@@ -241,7 +241,7 @@ export const moonInteriorMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.Damage, target: EffectTarget.Opponent, hit: { physical: 18 }, hits: 5 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Def],
     rewards: { xp: 900, gold: { min: 200, max: 280 }, drops: [] },
     sprite: { image: '/enemies/moon-interior/heart-of-the-moon.webp' },
   },

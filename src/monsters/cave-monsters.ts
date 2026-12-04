@@ -1,10 +1,11 @@
 import { DamageResponse, DamageType, StatusResponse } from '@/combat/damage'
 import { EffectTarget, EffectType } from '@/combat/skill-effect'
-import type { MonsterDefinition } from '@/monsters/monster-definition'
+import { DefensiveWeakness, type MonsterDefinition } from '@/monsters/monster-definition'
 
 /**
  * TODO: Stages 6–10 (Cave), in stage order. HP, damage, timings, and rewards are rough guesses;
- * DEF/AGI weaknesses and material drops are not designed yet (see `.documentation/monsters.md`).
+ * DEF/AGI weaknesses are a first pass; material drops are not designed yet (see
+ * `.documentation/monsters.md`).
  */
 export const caveMonsters: MonsterDefinition[] = [
   {
@@ -32,7 +33,7 @@ export const caveMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.Agi, target: EffectTarget.Self, charges: 2 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Def],
     rewards: { xp: 32, gold: { min: 8, max: 14 }, drops: [] },
     sprite: { image: '/enemies/cave/cave-bat.webp', scale: 0.55, groundOffset: 135 },
   },
@@ -69,7 +70,7 @@ export const caveMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 40, gold: { min: 10, max: 16 }, drops: [] },
     sprite: { image: '/enemies/cave/stone-tortoise.webp', scale: 0.75, groundOffset: 15 },
   },
@@ -123,7 +124,7 @@ export const caveMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 50, gold: { min: 12, max: 20 }, drops: [] },
     sprite: { image: '/enemies/cave/ankylosaur.webp', scale: 0.9, groundOffset: -8 },
   },
@@ -167,7 +168,7 @@ export const caveMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Def],
     rewards: { xp: 60, gold: { min: 14, max: 22 }, drops: [] },
     sprite: { image: '/enemies/cave/cave-mantis.webp', scale: 0.75, groundOffset: 15 },
   },
@@ -222,7 +223,7 @@ export const caveMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 120, gold: { min: 30, max: 45 }, drops: [] },
     sprite: { image: '/enemies/cave/sauropod.webp', scale: 1, groundOffset: 1 },
   },

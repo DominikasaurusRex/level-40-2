@@ -1,10 +1,10 @@
 import { DamageResponse, DamageType, StatusResponse } from '@/combat/damage'
 import { EffectTarget, EffectType } from '@/combat/skill-effect'
-import type { MonsterDefinition } from '@/monsters/monster-definition'
+import { DefensiveWeakness, type MonsterDefinition } from '@/monsters/monster-definition'
 
 /**
  * TODO: Stages 31–35 (Moon's Surface), in stage order. HP, damage, timings, rewards, and skill names
- * are rough guesses; DEF/AGI weaknesses, material drops, and sprites are not done yet (see
+ * are rough guesses and DEF/AGI weaknesses a first pass; material drops and sprites are not done yet (see
  * `.documentation/monsters.md`).
  */
 export const moonSurfaceMonsters: MonsterDefinition[] = [
@@ -52,7 +52,7 @@ export const moonSurfaceMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 260, gold: { min: 50, max: 72 }, drops: [] },
     sprite: { image: '/enemies/moon-surface/lunar-burrower.webp' },
   },
@@ -107,7 +107,7 @@ export const moonSurfaceMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.Thorns, target: EffectTarget.Self, amount: 5, duration: 6000 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 270, gold: { min: 52, max: 75 }, drops: [] },
     sprite: { image: '/enemies/moon-surface/crystal-scorpion.webp' },
   },
@@ -161,7 +161,7 @@ export const moonSurfaceMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 290, gold: { min: 55, max: 80 }, drops: [] },
     sprite: { image: '/enemies/moon-surface/meteor-beast.webp' },
   },
@@ -204,7 +204,7 @@ export const moonSurfaceMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.Agi, target: EffectTarget.Self, charges: 4 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 280, gold: { min: 54, max: 78 }, drops: [] },
     sprite: { image: '/enemies/moon-surface/lunar-phantom.webp' },
   },
@@ -252,7 +252,7 @@ export const moonSurfaceMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.Damage, target: EffectTarget.Opponent, hit: { physical: 25 }, hits: 4 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Def],
     rewards: { xp: 650, gold: { min: 140, max: 200 }, drops: [] },
     sprite: { image: '/enemies/moon-surface/lunar-leviathan.webp' },
   },

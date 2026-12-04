@@ -1,10 +1,10 @@
 import { DamageResponse, DamageType, StatusResponse } from '@/combat/damage'
 import { EffectTarget, EffectType } from '@/combat/skill-effect'
-import type { MonsterDefinition } from '@/monsters/monster-definition'
+import { DefensiveWeakness, type MonsterDefinition } from '@/monsters/monster-definition'
 
 /**
  * TODO: Stages 41–42 (Superbosses), in stage order. HP, damage, timings, rewards, and skill names
- * are rough guesses; DEF/AGI weaknesses, material drops, and sprites are not done yet (see
+ * are rough guesses and DEF/AGI weaknesses a first pass; material drops and sprites are not done yet (see
  * `.documentation/monsters.md`).
  */
 export const superbossMonsters: MonsterDefinition[] = [
@@ -57,7 +57,7 @@ export const superbossMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 1500, gold: { min: 300, max: 400 }, drops: [] },
     sprite: { image: '/enemies/superbosses/moons-shadow.webp' },
   },
@@ -105,7 +105,7 @@ export const superbossMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.Damage, target: EffectTarget.Opponent, hit: { physical: 35 }, hits: 6 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Def],
     rewards: { xp: 2500, gold: { min: 500, max: 700 }, drops: [] },
     sprite: { image: '/enemies/superbosses/the-moon.webp' },
   },

@@ -1,10 +1,10 @@
 import { DamageResponse, DamageType, StatusResponse } from '@/combat/damage'
 import { EffectTarget, EffectType } from '@/combat/skill-effect'
-import type { MonsterDefinition } from '@/monsters/monster-definition'
+import { DefensiveWeakness, type MonsterDefinition } from '@/monsters/monster-definition'
 
 /**
  * TODO: Stages 16–20 (Storm Mountain), in stage order. HP, damage, timings, rewards, and skill names
- * are rough guesses; DEF/AGI weaknesses, material drops, and sprites are not done yet (see
+ * are rough guesses and DEF/AGI weaknesses a first pass; material drops and sprites are not done yet (see
  * `.documentation/monsters.md`).
  */
 export const stormMountainMonsters: MonsterDefinition[] = [
@@ -47,7 +47,7 @@ export const stormMountainMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.AttackSpeed, target: EffectTarget.Opponent, multiplier: 0.6, duration: 5000 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 110, gold: { min: 24, max: 36 }, drops: [] },
     sprite: { image: '/enemies/storm-mountain/snow-crawler.webp' },
   },
@@ -82,7 +82,7 @@ export const stormMountainMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.Agi, target: EffectTarget.Self, charges: 3 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 115, gold: { min: 25, max: 38 }, drops: [] },
     sprite: { image: '/enemies/storm-mountain/lightning-wisp.webp' },
   },
@@ -132,7 +132,7 @@ export const stormMountainMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Def],
     rewards: { xp: 120, gold: { min: 26, max: 40 }, drops: [] },
     sprite: { image: '/enemies/storm-mountain/ice-raptor.webp' },
   },
@@ -192,7 +192,7 @@ export const stormMountainMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 130, gold: { min: 28, max: 42 }, drops: [] },
     sprite: { image: '/enemies/storm-mountain/thunder-beast.webp' },
   },
@@ -242,7 +242,7 @@ export const stormMountainMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 300, gold: { min: 70, max: 100 }, drops: [] },
     sprite: { image: '/enemies/storm-mountain/magma-titan.webp' },
   },

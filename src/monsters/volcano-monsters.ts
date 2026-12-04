@@ -1,10 +1,10 @@
 import { DamageResponse, DamageType, StatusResponse } from '@/combat/damage'
 import { EffectTarget, EffectType } from '@/combat/skill-effect'
-import type { MonsterDefinition } from '@/monsters/monster-definition'
+import { DefensiveWeakness, type MonsterDefinition } from '@/monsters/monster-definition'
 
 /**
  * TODO: Stages 11–15 (Volcano), in stage order. HP, damage, timings, rewards, and skill names are
- * rough guesses; DEF/AGI weaknesses, material drops, and sprites are not done yet (see
+ * rough guesses and DEF/AGI weaknesses a first pass; material drops and sprites are not done yet (see
  * `.documentation/monsters.md`).
  */
 export const volcanoMonsters: MonsterDefinition[] = [
@@ -40,7 +40,7 @@ export const volcanoMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 70, gold: { min: 16, max: 26 }, drops: [] },
     sprite: { image: '/enemies/volcano/magma-dweller.webp' },
   },
@@ -69,7 +69,7 @@ export const volcanoMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.Def, target: EffectTarget.Self, amount: 6, duration: 8000 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 80, gold: { min: 18, max: 28 }, drops: [] },
     sprite: { image: '/enemies/volcano/obsidian-armor.webp' },
   },
@@ -113,7 +113,7 @@ export const volcanoMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Def],
     rewards: { xp: 85, gold: { min: 20, max: 30 }, drops: [] },
     sprite: { image: '/enemies/volcano/frenzied-hunter.webp' },
   },
@@ -150,7 +150,7 @@ export const volcanoMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 90, gold: { min: 20, max: 32 }, drops: [] },
     sprite: { image: '/enemies/volcano/crystal-parasite.webp' },
   },
@@ -216,7 +216,7 @@ export const volcanoMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 200, gold: { min: 50, max: 75 }, drops: [] },
     sprite: { image: '/enemies/volcano/ash-phoenix.webp' },
   },

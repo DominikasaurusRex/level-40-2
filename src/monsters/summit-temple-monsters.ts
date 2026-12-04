@@ -1,10 +1,10 @@
 import { DamageResponse, DamageType, StatusResponse } from '@/combat/damage'
 import { EffectTarget, EffectType } from '@/combat/skill-effect'
-import type { MonsterDefinition } from '@/monsters/monster-definition'
+import { DefensiveWeakness, type MonsterDefinition } from '@/monsters/monster-definition'
 
 /**
  * TODO: Stages 21–25 (Summit Temple), in stage order. HP, damage, timings, rewards, and skill names
- * are rough guesses; DEF/AGI weaknesses, material drops, and sprites are not done yet (see
+ * are rough guesses and DEF/AGI weaknesses a first pass; material drops and sprites are not done yet (see
  * `.documentation/monsters.md`).
  */
 export const summitTempleMonsters: MonsterDefinition[] = [
@@ -24,7 +24,7 @@ export const summitTempleMonsters: MonsterDefinition[] = [
     },
     weapon: { name: 'Stone Fist', hit: { physical: 18 }, hits: 1, cooldown: 3000, initialCooldown: 3000 },
     skills: [],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 150, gold: { min: 30, max: 45 }, drops: [] },
     sprite: { image: '/enemies/summit-temple/ancient-construct.webp' },
   },
@@ -55,7 +55,7 @@ export const summitTempleMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 160, gold: { min: 32, max: 48 }, drops: [] },
     sprite: { image: '/enemies/summit-temple/counterattacking-sentinel.webp' },
   },
@@ -92,7 +92,7 @@ export const summitTempleMonsters: MonsterDefinition[] = [
         effects: [{ type: EffectType.Agi, target: EffectTarget.Self, charges: 4 }],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 170, gold: { min: 34, max: 50 }, drops: [] },
     sprite: { image: '/enemies/summit-temple/unstable-construct.webp' },
   },
@@ -122,7 +122,7 @@ export const summitTempleMonsters: MonsterDefinition[] = [
         cleanse: EffectTarget.Opponent,
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Agi],
     rewards: { xp: 180, gold: { min: 36, max: 52 }, drops: [] },
     sprite: { image: '/enemies/summit-temple/purifying-guardian.webp' },
   },
@@ -181,7 +181,7 @@ export const summitTempleMonsters: MonsterDefinition[] = [
         ],
       },
     ],
-    defensiveWeaknesses: [],
+    defensiveWeaknesses: [DefensiveWeakness.Def, DefensiveWeakness.Agi],
     rewards: { xp: 400, gold: { min: 90, max: 130 }, drops: [] },
     sprite: { image: '/enemies/summit-temple/storm-emperor.webp' },
   },
