@@ -163,6 +163,40 @@ Unlisted elemental and status responses are Normal.
 | 29 | Living Constellation | Ice | Fire resist, Thunder absorb | Haste, multi-hit Thunder attack | Normal | Normal |
 | 30 | Eclipse Guardian (Boss) | — | Fire, Ice resist | Curse, Haste, heavy Thunder strike | Normal | Normal |
 
+
+## Stages 31–35 — Moon Surface
+
+| Stage | Enemy | Weakness | Resistance / Absorb | Attacks / Mechanics | Poison | Stun |
+|---|---|---|---|---|---|---|
+| 31 | Lunar Burrower | Fire | — | Temporary Physical immunity, Stun, Physical attack | Normal | Normal |
+| 32 | Crystal Scorpion | Ice | Thunder resist | Thorns, Poison, Thunder attack | Immune | Normal |
+| 33 | Meteor Beast | Ice | Fire resist | Heavy flat DEF, Retaliation, Fire burst | Normal | Resistant |
+| 34 | Lunar Phantom | — | Fire resist | Curse, AGI, Ice attack | Immune | Normal |
+| 35 | Lunar Leviathan (Boss) | Thunder | Ice resist | Forced cleanse, regeneration, heavy multi-hit Physical attack | Resistant | Resistant |
+
+## Stages 36–40 — Moon Interior & Core
+
+| Stage | Enemy | Weakness | Resistance / Absorb | Attacks / Mechanics | Poison | Stun |
+|---|---|---|---|---|---|---|
+| 36 | Lunar Parasite | Fire | Ice absorb | Poison, Haste, regeneration | Immune | Normal |
+| 37 | Living Crystal | Thunder | Fire, Ice resist | Heavy flat DEF, Thorns, Thunder attack | Normal | Immune |
+| 38 | Abyssal Maw | — | — | Curse, Slow, heavy Physical attack | Resistant | Normal |
+| 39 | Core Guardian | Ice | Thunder absorb | Alternating DEF and AGI, Retaliation, Fire attack | Normal | Resistant |
+| 40 | Heart of the Moon (Boss) | — | Fire, Ice, Thunder resist | Curse, forced cleanse, multi-hit Physical attack | Resistant | Resistant |
+
+## Stages 41–42 — Superbosses
+
+| Stage | Enemy | Weakness | Resistance / Absorb | Attacks / Mechanics | Poison | Stun |
+|---|---|---|---|---|---|---|
+| 41 | Moon's Shadow | — | Physical resist | Curse, AGI, Thunder Retaliation | Immune | Resistant |
+| 42 | The Moon | — | Fire, Ice, Thunder resist | Forced cleanse, regeneration, devastating multi-hit Physical attack | Resistant | Resistant |
+
+### Notes
+
+- Moon's Shadow combines Curse and Retaliation, punishing both excessive damage output and excessive hit frequency.
+- The Moon challenges sustained damage output and defensive skill timing through regeneration, forced cleanse and powerful attacks.
+- Defeating Stage 42 triggers the true ending: "Fin!"
+
 ### Notes
 
 - Astral Mimic cycles through three forms:
