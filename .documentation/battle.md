@@ -18,7 +18,7 @@ the loadout holds for the whole run. It has **six slots**:
 
 | Slots | What | Notes |
 | --- | --- | --- |
-| 3 weapons | From the unlocked arsenal | Each weapon attacks automatically (its **default attack**) and can be empowered. Every hit has a Physical part (may be 0) plus at most one element. Equipped weapons cannot be deactivated, even when the enemy absorbs their element. |
+| 3 weapons | From the unlocked arsenal | Each weapon attacks automatically (its **default attack**) and can be empowered. Every hit has a Physical part (may be 0) plus at most one element. Weapons can be deactivated during combat, for example when the enemy absorbs their element (see **Weapon Activation** below). |
 | 3 active skills | Bought through the skill board | Used manually. A skill is a list of effects and may also cleanse; one skill may combine several effects. |
 
 Passive skill-board nodes are not slots: everything bought on the board applies all the time.
@@ -33,8 +33,8 @@ skills**.
 - **Default attacks** (the player's three weapon attacks and the monster's basic attack) are shown on
   a **timeline** of when they will trigger, for both the monster and the player.
 - Their timing follows from cooldowns, so it can be predicted. The timeline shows the projection for
-  the current state and updates when something changes it: Haste/Slow, Stun, Demon Dance, a new
-  monster.
+  the current state and updates when something changes it: Haste/Slow, Stun, Demon Dance,
+  activating or deactivating a weapon, a new monster.
 - **Monster skills without a condition** fire as soon as their cooldown is over, so they are
   predictable too and **are shown on the timeline**. The player can see them coming and prepare.
 - **Not on the timeline:** monster skills with a condition (they fire whenever the condition holds)
@@ -57,18 +57,20 @@ skills**.
 
 Not taken from the mockup: the "Exit Combat" and flee buttons (there is no retreat from a run). Not
 decided yet: a combat log, how Shield/DEF/AGI values are shown, how the empowerment bars and
-readied weapons are shown, how a readied weapon is activated, how skill readiness is shown, the resource bar, and the stage display.
+readied weapons are shown, how a readied weapon is unleashed, how skill readiness is shown, the resource bar, and the stage display.
 
 ## Player actions
 
 Besides the automatic default attacks, the player can act **at any time**:
 
 - **Use an active skill** whenever it is ready (its cooldown is over).
-- **Charge and empower weapons** (charge any weapon to ready it, activate one readied weapon when no
-  empowerment is active) following the readying rules in `level40-2-design-doc.md`.
+- **Activate or deactivate weapons** (see **Weapon Activation** below).
+- **Charge and empower weapons** (click a weapon to speed up its charge, unleash one readied weapon
+  when no empowerment is active) following the readying rules in `level40-2-design-doc.md`.
 
 The only thing that stops this is **Stun**: while stunned, no attack or skill can be used, not even a
-ready one, and the empowerment bar does not charge.
+ready one, and the empowerment bar does not charge. Weapons can still be activated and deactivated
+during a Stun; it makes no difference until the Stun ends, since no weapon can attack.
 
 A fight still runs without any input.
 
@@ -86,6 +88,12 @@ current state of the fight, so a player's action can trigger them right away:
 - A **heal** or **Regeneration** waits until the monster has lost enough HP.
 
 Monster skills without a condition fire as soon as their cooldown is over.
+
+Some monsters also react directly to the player's hits (see "Monster mechanics" in
+`level40-2-balance-progression.md`):
+
+- **Retaliation** counterattacks after the monster has received a certain number of hits.
+- **Thorns** deals a small, flat amount of damage to the player per successful hit.
 
 ## Skill presentation
 
@@ -118,13 +126,17 @@ final blow.
     - 2 active: ×1.25 speed
     - 1 active: ×1.5 speed
 - Speed multipliers are provisional and subject to numerical balancing.
+- The bonus works together with Haste/Slow and Demon Dance: Demon Dance replaces the Dual Blades'
+  base speed, and the fewer-active-weapons bonus and Haste apply on top. Starting Demon Dance removes
+  an active Slow; an active Haste stays.
+- Weapons can be activated and deactivated while stunned.
 - Deactivation allows players to avoid healing enemies through elemental absorption.
 - More enemies may use permanent or temporary elemental absorption to encourage active weapon management.
 
 ### Empowerment
 - All active weapons passively accumulate empowerment charge.
 - Clicking a weapon accelerates its charge.
-- Only one weapon can have an active empowered burst at a time.
+- Only one weapon can be unleashed (empowered) at a time.
 - Deactivated weapons slowly lose empowerment charge, down to zero.
-- Deactivating an empowered weapon immediately ends its burst.
-- Exact charge rates, decay rates, and burst durations are determined during numerical balancing.
+- Deactivating an empowered weapon immediately ends its empowerment.
+- Exact charge rates, decay rates, and empowerment durations are determined during numerical balancing.

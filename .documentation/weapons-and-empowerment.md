@@ -31,8 +31,12 @@ Empowerment is not always a timed damage bonus. It can be either:
 - A special technique, such as Charged Smash or a Staff spell.
 
 All weapons can be **readied** (empowerment bar full) at once, but only **one empowerment can be
-active at a time**. The player activates a readied weapon, following the readying rules in the main
+active at a time**. The player unleashes a readied weapon, following the readying rules in the main
 design document.
+
+Active weapons charge their empowerment bar passively, and clicking speeds it up. Equipped weapons
+can be deactivated during combat; a deactivated weapon does not attack and slowly loses its charge,
+and deactivating the empowered weapon ends its empowerment immediately (see `battle.md`).
 
 **Empowered states can never be cleansed**, neither by an enemy's forced cleanse nor by the
 player's own cleanse (see `level40-2-balance-progression.md`). This keeps defensive states such as
@@ -55,8 +59,9 @@ When empowered, Dual Blades enter **Demon Dance** for a limited duration and att
 more frequently.
 
 Demon Dance **replaces the weapon's attack speed** with its own, faster speed. It is not Haste:
-Haste and Slow still multiply on top of it, so Demon Dance with Haste is even faster, and Slow
-cannot remove it.
+Haste and the fewer-active-weapons bonus (see `battle.md`) still multiply on top of it, so Demon
+Dance with Haste is even faster. **Starting Demon Dance removes an active Slow**; an active Haste
+stays. Slow cannot end Demon Dance.
 
 The initial Demon Dance increases attack frequency rather than directly increasing damage. Later
 skill-board upgrades may:
@@ -102,11 +107,11 @@ Hammer replaces the old slow, heavy Axe role.
 
 ### Charged Smash
 
-When the player activates a readied Hammer, it performs **Charged Smash**. It deals increased damage
+When the player unleashes a readied Hammer, it performs **Charged Smash**. It deals increased damage
 and applies Stun.
 
 Charged Smash must not lose its value because of the Hammer's long normal cooldown. It should
-trigger immediately on activation or otherwise be guaranteed to land rather than expiring before the
+trigger immediately when unleashed or otherwise be guaranteed to land rather than expiring before the
 next attack.
 
 Later skill-board upgrades may:

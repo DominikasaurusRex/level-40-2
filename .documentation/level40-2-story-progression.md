@@ -15,7 +15,7 @@ The player is an adventurer called to a small town recently devastated by an eno
 | 21–25 | Summit Temple: the storm guardian that devastated the town is the boss at stage 25. |
 | 26–30 | Broken temple floating in space. |
 | 31–35 | Moon’s surface, travelling toward an entrance to its interior. |
-| 36–40 | Moon’s interior, culminating in the Moon’s Core at stage 40. |
+| 36–40 | Moon’s interior, culminating in the Heart of the Moon at stage 40. |
 | 41 | Superboss: Moon’s Shadow. |
 | 42 | Superboss: the Moon itself. |
 
@@ -33,16 +33,16 @@ These are rough planning targets, not locked rosters or balancing quotas. “Ele
 | 6–10 | Select from the original Cave and Wasteland: Cave Bat, Stone Tortoise, Cave Scorpion, Cave Mantis, Stone Golem, Frilled Lizard, Raptor, Ankylosaur, Sauropod, Wyvern. Only five slots; these are candidates. | About 2 | About 3 | Broaden the introduction so fire, ice and thunder all have useful offensive matchups by stage 10. Exact enemy attack elements remain open. |
 | 11–15 | Mostly new glacial-volcanic creatures; old monsters can be adapted where they fit. | 2–3 | 3–4 | Fire dominant, some ice; physical attacks remain present. |
 | 16–20 | Mostly new mountain predators and storm creatures. | 2–3 | 3–4 | Ice and thunder dominant, little fire. Fire weapons can find useful targets among ice creatures, subject to individual weaknesses. |
-| 21–25 | Temple guardians and the storm guardian boss. Original Ruins monsters are possible candidates: Animated Armor, Gargoyle, Ancient Sentinel, Ruined Colossus; none selected yet. | 2–3 | 3–4 | Thunder fits the boss; other guardians can provide fire and ice variety. Exact distribution remains open. |
+| 21–25 | Temple guardians and the storm guardian boss. The working roster is in `enemies-status.md`. | 2–3 | 3–4 | Thunder fits the boss; other guardians can provide fire and ice variety. Exact distribution remains open. |
 | 26–30 | Broken celestial constructs, animated armour and star spirits. Reuse or adapt original Ruins monsters where suitable. | 2–3 | 3–4 | Mix fire, ice and thunder across celestial guardians; no single-element requirement. |
 | 31–35 | New lunar beasts, burrowers, crystal creatures and meteor-armoured monsters. | About 3 | About 4 | Cold lunar creatures, electrical crystals and burning meteor creatures offer all three elements. |
-| 36–40 | New creatures and defences within the moon, ending with the Moon’s Core. Exact visual and monster direction remains open. | 3–4 | 3–4 | All three elements remain relevant; the core's attacks and affinities are undecided. |
+| 36–40 | New creatures and defences within the moon, ending with the Heart of the Moon. Exact visual and monster direction remains open. | 3–4 | 3–4 | All three elements remain relevant; the Heart of the Moon's attacks and affinities are in `enemies-status.md`. |
 
 The split within paired five-stage areas is flexible: aim for roughly 4–5 elemental attackers across stages 11–20, 5–6 across 21–30 and 6–7 across 31–40. These targets describe increasing elemental presence, not a requirement to remove physical attacks.
 
 Balance elemental opportunities across the run rather than making every area evenly mixed. Across the final ten stages, each element should have at least two worthwhile offensive targets. A useful matchup can mean a weakness, or normal damage where another element is resisted. Consider encounter difficulty and duration as well as raw counts.
 
-Early weaknesses need not come with resistances. Introduce resistance, immunity and absorption more selectively as player options expand. Avoid long late-game stretches that make one element consistently ineffective, especially because equipped weapons cannot be deactivated. Exact resistances and superboss affinities will be decided with the individual rosters.
+Early weaknesses need not come with resistances. Introduce resistance, immunity and absorption more selectively as player options expand. Avoid long late-game stretches that make one element consistently ineffective, even though equipped weapons can be deactivated (deactivating one costs its attacks and empowerment charge). Exact resistances and superboss affinities will be decided with the individual rosters.
 
 ## Stage 25 — Apparent Victory
 
@@ -56,6 +56,6 @@ A possible final image is a starry sky with a giant eye opening on the moon. The
 
 The player goes to space after the summit temple, crossing a broken floating temple and the moon’s surface before entering the moon to confront the threat within.
 
-The final encounters progress from the **Moon’s Core** at stage 40 to the **Moon’s Shadow** at 41 and **the Moon itself** at 42. Defeating the final superboss leads to **“Fin!”**.
+The final encounters progress from the **Heart of the Moon** at stage 40 to the **Moon’s Shadow** at 41 and **the Moon itself** at 42. Defeating the final superboss leads to **“Fin!”**.
 
-Exact monster identities, area rosters, the transition into space and the connections between the final three bosses remain to be developed. These are the current working story and area choices.
+The working roster for all 42 stages is in `enemies-status.md`; names from stage 11 onward are provisional. The final creature identities, the transition into space and the connections between the final three bosses remain to be developed. These are the current working story and area choices.

@@ -4,9 +4,10 @@ The monster for each stage. Areas, bosses, and the story come from
 `level40-2-story-progression.md`, which takes precedence. This document supersedes the original
 roster in `level40-system-documentation/06-enemies.md`.
 
-Only the stage order is decided so far. Stats, elements, damage-type and status responses, DEF/AGI
-weaknesses, material drops, and skills are still to be designed. The original Level 40 values are
-a reference only.
+The monster for every stage (1–42) is decided. Elemental weaknesses and resistances, attacks and
+mechanics, and Poison/Stun responses are in `enemies-status.md`, which is the up-to-date source for
+them. Stats, DEF/AGI weaknesses, material drops, and the exact skills are still to be designed. The
+original Level 40 values are a reference only.
 
 ## Monster definition rules
 
@@ -48,8 +49,8 @@ Settled:
 ## Stage order
 
 Sprites live in `public/enemies/<area>/`. Monster data lives in `src/monsters/<area>-monsters.ts`
-(`forest-monsters.ts` for stages 1–5, `cave-monsters.ts` for stages 6–10), still with the original
-Level 40 stats.
+(`forest-monsters.ts` for stages 1–5, `cave-monsters.ts` for stages 6–10), in the Level 40 2 shape
+with placeholder numbers. Stages 11–42 have no sprites or monster data yet.
 
 ### Stages 1–5: Field + Forest
 
@@ -86,33 +87,40 @@ Values, durations, and cooldowns are balancing work.
 
 ### Stages 11–42
 
-Not decided yet. See `level40-2-story-progression.md` for the area direction of each stage range.
+Names from stage 11 onward are provisional combat concepts until the actual creatures are selected.
+No sprites yet.
 
-
-
-## Stages 11–15 — Volcano
-
-| Stage | Enemy | Weakness (×2) | Resistance / Absorb | Attacks and Mechanics | Poison | Stun |
-|---|---|---|---|---|---|---|
-| 11 | Magma Dweller | Ice | Fire resistant (×0.5) | Physical and Fire attacks | Normal | Normal |
-| 12 | Obsidian Armor | — | Fire resistant (×0.5) | Heavy flat DEF, Physical attacks | Normal | Normal |
-| 13 | Frenzied Hunter | Thunder | — | Haste, rapid Physical and Thunder attacks | Normal | Normal |
-| 14 | Crystal Parasite | Fire, Ice | Temporary Ice + Thunder absorb | Temporary elemental absorption | Normal | Normal |
-| 15 | **Ash Phoenix (Boss)** | Thunder | Fire absorb (permanent) | AGI, Regeneration, Fire attacks | Normal | Immune |
-
-### Mechanical Notes
-
-- **Stage 11:** Introduces a stronger focus on Fire damage and Fire resistance.
-- **Stage 12:** Heavy flat DEF rewards high-damage individual hits and Poison.
-- **Stage 13:** Uses Haste to increase attack frequency. Thunder attacks and Thunder vulnerability coexist intentionally.
-- **Stage 14:** Temporarily absorbs Ice and Thunder simultaneously. Ice vulnerability applies outside the absorption phase. Fire remains effective throughout. No regeneration.
-- **Stage 15:** Fire damage heals the boss. AGI interferes with direct attacks, while regeneration restores HP. Immune to Stun, but Poison remains effective.
-
-### General Rules
-
-- All unlisted elemental responses are Normal (×1).
-- All unlisted Poison and Stun responses are Normal.
-- Poison is effective against all five enemies.
-- No additional mechanics are assumed.
-- Exact HP, damage, DEF, AGI, skill durations, and cooldowns remain undecided.
-- Enemy names are working concepts until actual creatures are selected.
+| Stage | Area | Monster |
+| ---: | --- | --- |
+| 11 | Volcano | Magma Dweller |
+| 12 | Volcano | Obsidian Armor |
+| 13 | Volcano | Frenzied Hunter |
+| 14 | Volcano | Crystal Parasite |
+| 15 | Volcano | Ash Phoenix (boss) |
+| 16 | Stormy Mountain Exterior | Snow Crawler |
+| 17 | Stormy Mountain Exterior | Lightning Wisp |
+| 18 | Stormy Mountain Exterior | Ice Raptor |
+| 19 | Stormy Mountain Exterior | Thunder Beast |
+| 20 | Stormy Mountain Exterior | Magma Titan (boss) |
+| 21 | Storm Temple | Ancient Construct |
+| 22 | Storm Temple | Counterattacking Sentinel |
+| 23 | Storm Temple | Unstable Construct |
+| 24 | Storm Temple | Purifying Guardian |
+| 25 | Storm Temple | Storm Emperor (boss) |
+| 26 | Ruined Space Temple | Shattered Guardian |
+| 27 | Ruined Space Temple | Astral Mimic |
+| 28 | Ruined Space Temple | Void Parasite |
+| 29 | Ruined Space Temple | Living Constellation |
+| 30 | Ruined Space Temple | Eclipse Guardian (boss) |
+| 31 | Moon Surface | Lunar Burrower |
+| 32 | Moon Surface | Crystal Scorpion |
+| 33 | Moon Surface | Meteor Beast |
+| 34 | Moon Surface | Lunar Phantom |
+| 35 | Moon Surface | Lunar Leviathan (boss) |
+| 36 | Moon Interior & Core | Lunar Parasite |
+| 37 | Moon Interior & Core | Living Crystal |
+| 38 | Moon Interior & Core | Abyssal Maw |
+| 39 | Moon Interior & Core | Core Guardian |
+| 40 | Moon Interior & Core | Heart of the Moon (boss) |
+| 41 | Superboss | Moon's Shadow |
+| 42 | Superboss | The Moon |

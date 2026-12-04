@@ -32,7 +32,7 @@ Working design notes, 2026-11-01. This describes the **sequel**, not the origina
 
 - The player starts with **Sword & Shield**. Other weapon families unlock during play.
 - Unlocking a weapon adds it to the available arsenal. Only weapons equipped in the run loadout attack automatically.
-- **Equipped weapons cannot be deactivated during a run.** They continue attacking even when an enemy absorbs their element and is healed by them. Players must account for this when preparing their loadout.
+- **Equipped weapons can be deactivated and reactivated during combat.** Only active weapons attack. Deactivating a weapon lets the player stop it from healing an enemy that absorbs its element, and speeds up the remaining active weapons (see **battle.md**). More enemies may use permanent or temporary elemental absorption to encourage active weapon management.
 - There are four weapon families: **Dual Blades, Sword & Shield, Hammer, and Staff**. Their cadence,
   roles, and empowerment mechanics are defined in **weapons-and-empowerment.md**.
 - Weapon families can have multiple individual weapons with different damage values and elements.
@@ -60,19 +60,21 @@ The player's innate responses are **always Normal** (every damage type, Poison, 
 
 ## Active play during runs
 
-Active play has two parts: building weapon empowerment through clicks, and timing a few active skills. Combat still proceeds automatically without input.
+Active play has three parts: choosing which weapons are active, speeding up weapon empowerment through clicks, and timing a few active skills. Combat still proceeds automatically without input.
 
 The full loadout, the attack timeline, when the player can act, and how monsters react are in
 **battle.md**.
 
 ### Readying and empowering weapons
 
-- Repeatedly clicking a weapon fills its **empowerment bar**. Every weapon has its own bar and keeps
-  its charge when the player clicks another weapon.
+- Every weapon has its own **empowerment bar**. **Active weapons charge it passively**; clicking a
+  weapon speeds up its charge. A weapon keeps its charge when the player clicks another weapon.
+- **Deactivated weapons slowly lose charge**, down to zero. Deactivating the empowered weapon
+  immediately ends its empowerment.
 - A weapon with a full bar is **readied**. **All three weapons can be readied at the same time.**
-- A readied weapon does not empower on its own: the **player activates** it. How activation works in
+- A readied weapon does not empower on its own: the **player unleashes** it. How unleashing works in
   the UI is not decided yet.
-- Only **one empowerment can be active at a time**. A readied weapon can be activated only when no
+- Only **one empowerment can be active at a time**. A readied weapon can be unleashed only when no
   other empowerment is active; it cannot end or replace an active one.
 - **During an empowerment, the other weapons can still be charged and readied.** Only the empowered
   weapon's own bar does not charge.

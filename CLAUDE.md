@@ -111,8 +111,8 @@ Working design docs in `.documentation/`. They describe the sequel, not the orig
 | `library-modal.md` | Library monster manual: discovery rules, stats, responses, seen skills |
 | `quest-board-modal.md` | Quest Board: stage list, four quests per monster, quest states |
 | `bar-modal.md` | Bar Gold ↔ XP exchange interface |
-| `enemies.md` | Monster per stage and its sprite (stages 1–10 decided so far) |
-| `enemies-status.md` | Elemental weaknesses/resistances, attacks and mechanics, and Poison/Stun responses for stages 1–10 |
+| `enemies.md` | Monster per stage (1–42) and its sprite (stages 1–10 so far), monster definition rules |
+| `enemies-status.md` | Up-to-date source for elemental weaknesses/resistances, attacks and mechanics, and Poison/Stun responses for stages 1–42 |
 | `cleaning.md` | Plan for removing or reworking the original code |
 | `credits.md` | Working credits and asset attribution list |
 

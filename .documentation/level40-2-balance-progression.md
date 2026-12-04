@@ -79,7 +79,8 @@ These examples should remain mixed across board regions rather than segregated i
   15-damage, 15-second Poison. The merged Poison ticks at the stronger Poison's tick interval.
 - **Stun:** while stunned, a combatant cannot use **any** attack or skill, not even one that is
   already ready. For the player this includes manually used active skills, and the empowerment bar
-  does not charge. **Cooldowns are independent of everything, Stun included**: they keep running,
+  does not charge. The player **can still activate and deactivate weapons** while stunned; it makes
+  no difference until the Stun ends, since no weapon can attack. **Cooldowns are independent of everything, Stun included**: they keep running,
   and whatever becomes ready during the Stun waits until it ends.
 - **Haste / Slow** (working names): speed up or slow down a combatant's **default attacks** for a
   duration. Haste is a positive status (usually cast on yourself, so you attack more often), Slow a
@@ -92,8 +93,11 @@ These examples should remain mixed across board regions rather than segregated i
   - Haste and Slow are **one speed status**: whatever was applied **most recently wins** and
     replaces the other, so the player and the enemy can override each other's speed effect (the
     same rule as temporary damage responses).
-  - They do **not** change the empowerment bar; the player controls it.
+  - They do **not** change how fast the empowerment bar charges.
   - Nothing resists them: there is no status response to Haste or Slow.
+  - They combine with the player's other speed modifiers: the fewer-active-weapons bonus and Demon
+    Dance's attack speed (see `battle.md` and `weapons-and-empowerment.md`). **Starting Demon Dance
+    removes an active Slow** from the player; an active Haste stays.
 - **Regeneration:** restores HP over time, capped at maximum HP.
 - **Shield:** a pool of temporary HP, carried over from the original Level 40 (where DEF was displayed as "Shield"). It absorbs damage point-for-point before HP is lost and is used up as it does. It stacks and does not expire, so it can be built up against weak enemies and carried into later fights. Not to be confused with Barrier.
 - **DEF:** flat damage reduction **per hit** for a fixed duration; particularly effective against many small hits (e.g., Dual Blades). It is not an accumulating pool; that role belongs to Shield.
@@ -191,6 +195,19 @@ Every other monster skill has no condition and fires as soon as its cooldown is 
 
 Every skill also has an **initial cooldown**: how long it waits at the start of a fight before its
 first use. After that, its normal cooldown applies.
+
+## Monster mechanics
+
+Mechanics used by the monster roster (`enemies-status.md`) beyond the statuses and effects above:
+
+- **Retaliation:** triggers a powerful counterattack after receiving a certain number of hits. It
+  follows normal damage and defensive rules. A Retaliation can carry an element (for example
+  Thunder Retaliation).
+- **Thorns:** deals a small, flat amount of damage to the player per successful hit. Player DEF
+  reduces this damage and can negate it entirely.
+- **Shifting Defenses:** alternates between heavy flat DEF and high AGI.
+- **Forced cleanse:** removes all positive player effects, including accumulated Shield (see
+  **Cleansing** above).
 
 ## Damage resolution, DEF, and absorption
 
