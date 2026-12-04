@@ -3,11 +3,11 @@ import type { CleanseTarget, SkillEffect } from '@/combat/skill-effect'
 import type { MaterialId } from '@/resources/resources'
 
 /**
- * A Level 40 2 monster (see `.documentation/enemies.md`). Its stage is its position in the stage
+ * A Level 40 2 monster (see `.documentation/monsters.md`). Its stage is its position in the stage
  * list. Skill conditions (the monster AI) follow from what a skill does, so they are not stored.
  */
 export interface MonsterDefinition extends CombatantCore {
-  /** Every fifth stage. The Library shows a boss icon next to the name. */
+  /** Every fifth stage and the superbosses. The Library shows a boss icon next to the name. */
   boss: boolean
   weapon: MonsterWeapon
   /** At most three. */

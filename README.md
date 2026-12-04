@@ -19,6 +19,7 @@ So at any point the game is a mix of:
 
 | Location | Contents |
 | -------- | -------- |
+| [`.documentation/README.md`](./.documentation/README.md) | The **Level 40 2** design: run loop, story and areas, combat, battle, weapons, progression, monsters, Town. This is the target. |
 | [`.documentation/level40-system-documentation/`](./.documentation/level40-system-documentation/README.md) | How the **original** Level 40 works: architecture, combat, progression, weapons, skills, enemies, balancing, saving, UI. This is the baseline. |
 
 When a system is redesigned, its new documentation lives alongside it. The original docs stay as a

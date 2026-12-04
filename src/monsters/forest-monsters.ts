@@ -4,8 +4,8 @@ import type { MonsterDefinition } from '@/monsters/monster-definition'
 
 /**
  * TODO: Stages 1–5 (Forest), in stage order. All numbers are placeholders based on the
- * original Level 40 values. Elements, responses, weaknesses, and material drops are not designed
- * yet (see `.documentation/enemies.md`).
+ * original Level 40 values. The designed responses and mechanics in `.documentation/monsters.md` are
+ * not entered yet; weaknesses and material drops are not designed yet.
  */
 export const forestMonsters: MonsterDefinition[] = [
   {

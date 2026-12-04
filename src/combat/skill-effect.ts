@@ -1,6 +1,6 @@
 import type { DamageResponse, DamageType, HitDamage } from './damage'
 
-/** The Level 40 2 skill effects (see `level40-2-balance-progression.md`). */
+/** The Level 40 2 skill effects (see `.documentation/combat.md`). */
 export enum EffectType {
   Damage = 'damage',
   Poison = 'poison',

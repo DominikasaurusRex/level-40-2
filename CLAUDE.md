@@ -32,7 +32,7 @@ and how; ask when the intended new design is unclear.
   - Town: places as `PlaceId` (`src/town/town.ts`) with conditional backgrounds, `TownScreen.vue`,
     `PlaceScreen.vue`, NPC chats (`src/town/chats.ts`), and the Gate's `EmbarkConfirmation.vue`.
   - Town modals: the shared paper-book `ui/BookModal.vue` (top and left bookmarks, see
-    `book-modal.md`), wrapped by one modal per place in its own subfolder of `town/`: Inn
+    `town-ui.md`), wrapped by one modal per place in its own subfolder of `town/`: Inn
     `repair/TownRepairModal.vue`, Library `library/MonsterManualModal.vue`, Quest Board
     `quest-board/QuestBoardModal.vue`, Bar `bar/ExchangeModal.vue`, Smithy
     `smithy/SmithyModal.vue`. So far they only show their bookmarks; the pages are empty.
@@ -45,7 +45,7 @@ and how; ask when the intended new design is unclear.
     (a placeholder, reached by embarking at the Gate). The original battle view, tutorials,
     level-ups, and boss cutscenes are no longer wired in.
   - Enemy sprites for stages 1–10 in `public/enemies/forest/` and `public/enemies/cave/` (see
-    `enemies.md`).
+    `monsters.md`).
 - Everything else follows the original docs until it is replaced; the Level 40 2 docs describe the
   target.
 
@@ -96,34 +96,27 @@ Rules:
 
 ### Level 40 2 design (the target)
 
-Working design docs in `.documentation/`. They describe the sequel, not the original:
+Design docs in `.documentation/`. They describe the sequel, not the original. Start at
+`.documentation/README.md` (index, run loop, terminology):
 
-| File | Covers |
-| ---- | ------ |
-| `level40-2-design-doc.md` | Overview: run loop, combat continuity, weapons, damage types, active play, skill board, stage skipping, resources, Town |
-| `level40-2-story-progression.md` | Premise, areas and bosses for stages 1–42, monster reuse, elemental planning, endings |
-| `level40-2-balance-progression.md` | Skill board structure, weapon damage structure, the status roster, damage resolution order |
-| `battle.md` | A fight from the player's side: six-slot loadout, attack timeline, player actions, monster reactions |
-| `weapons-and-empowerment.md` | Four weapon families, attack cadence, empowered states and techniques, status responses |
-| `town.md` | Town facility repairs, upgrades, Gate resource protection, and facility progression |
-| `book-modal.md` | Shared paper-book look of the Town modals: top and left bookmarks per modal |
-| `town-repair-modal.md` | Inn's repair/upgrade modal: layout, cost display, Upgrade button |
-| `library-modal.md` | Library monster manual: discovery rules, stats, responses, seen skills |
-| `quest-board-modal.md` | Quest Board: stage list, four quests per monster, quest states |
-| `bar-modal.md` | Bar Gold ↔ XP exchange interface |
-| `enemies.md` | Monster per stage (1–42) and its sprite (stages 1–10 so far), monster definition rules |
-| `enemies-status.md` | Up-to-date source for elemental weaknesses/resistances, attacks and mechanics, and Poison/Stun responses for stages 1–42 |
-| `cleaning.md` | Plan for removing or reworking the original code |
-| `credits.md` | Working credits and asset attribution list |
-
-Terminology: **zone**, **stage**, and **level** are interchangeable and all mean one of the 42
-fights (stage 1 = Slime). The player has no levels anymore, so "level" never refers to the player in
-Level 40 2. **Area** is the group of stages (Forest, Cave, ...).
+| File | Owns |
+| ---- | ---- |
+| `README.md` | Index, run loop, terminology, general rules |
+| `story-and-areas.md` | Premise, stages and endings, areas, elemental planning, story beats |
+| `combat.md` | Combat continuity, damage types and responses, statuses, skill effects, cleansing, monster conditions and mechanics, damage resolution |
+| `battle.md` | A fight from the player's side: loadout, timeline, player actions, weapon activation, monster reactions, presentation, screen layout |
+| `weapons.md` | Weapon families, damage structure, grades, empowerment (charge, ready, unleash) |
+| `progression.md` | XP and skill points, active skills, skill board, quests and stage skipping, endgame target |
+| `monsters.md` | Monster definition rules and the roster for stages 1–42 |
+| `town.md` | Town facilities, repairs and upgrades, Gate raid, resources and rewards |
+| `town-ui.md` | The book look and the layout of every Town modal |
+| `cleaning.md` | Plan for removing or reworking the original code (not design) |
+| `credits.md` | Working credits and asset attribution list (not design) |
 
 Rules for these docs:
 
-- Where they overlap, the **story doc wins** on areas, bosses, and the story. The design doc is the
-  overview; the other two hold the details.
+- **Every fact lives in exactly one document**; the others link to it. Change a fact only in its
+  owning document.
 - They separate settled decisions from open ones. Do not fill open questions with invented content.
 - Numerical balancing is deliberately deferred to implementation. The original game's numbers are a
   reference, not values to keep.
@@ -162,7 +155,7 @@ no level-ups, combat state carries between fights):
    combat core (HP, Shield, DEF, AGI, statuses, damage and status responses, effects, damage
    resolution). How each one acts is separate: the player has three weapons with empowerment and
    three manually used active skills; a monster has one basic attack and up to three skills fired by
-   cooldown and AI conditions (see `enemies.md`).
+   cooldown and AI conditions (see `monsters.md`).
 2. Static definitions are separate from runtime state. Never mutate imported static data (rosters,
    place lists, resource lists, ...).
 3. One combat engine (`advanceFight`) serves both the live game and the balance simulator. Hooks
